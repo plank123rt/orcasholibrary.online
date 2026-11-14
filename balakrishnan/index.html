@@ -32,21 +32,22 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--violet);outline
 .who p{margin:2px 0 0;color:#c6c9ea;font-size:14px}
 
 .wrap{padding:6px 16px calc(40px + env(safe-area-inset-bottom,0px))}
-.card{background:var(--card);border-radius:20px;margin-top:12px;padding:14px 14px 14px 16px;border-left:8px solid var(--c);display:flex;align-items:center;gap:12px;box-shadow:0 1px 0 var(--line),0 10px 26px -20px rgba(20,24,58,.45)}
+.card{background:var(--card);border-radius:20px;margin-top:12px;padding:14px 16px 14px 16px;border-left:8px solid var(--c);display:flex;flex-direction:column;align-items:stretch;gap:12px;box-shadow:0 1px 0 var(--line),0 10px 26px -20px rgba(20,24,58,.45)}
+.head{display:flex;align-items:center;gap:12px;min-width:0}
 .emoji{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:25px;background:#f4f1fb;flex:none}
 .info{flex:1;min-width:0}
-.nm{display:flex;align-items:center;gap:8px}
-.nm b{font-size:17px;line-height:1.2;min-width:0}
+.nm{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nm b{font-size:18px;line-height:1.2;min-width:0;overflow-wrap:anywhere}
 .i{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--c);color:var(--c);font-weight:800;font-size:14px;font-family:Georgia,serif;font-style:italic;line-height:1;display:grid;place-items:center;background:#fff}
 .i:active{background:#f4f1fb}
 .info small{display:block;color:var(--mute);font-size:12.5px;margin-top:3px}
-.ctl{display:flex;align-items:center;gap:8px;flex:none}
-.minus{width:40px;height:40px;border-radius:12px;background:#f0ecfb;color:var(--violet);font-size:22px;font-weight:700;line-height:1}
+.ctl{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.minus{flex:none;width:54px;height:54px;border-radius:12px;background:#f0ecfb;color:var(--violet);font-size:22px;font-weight:700;line-height:1}
 .minus:active{background:#e2dbf8}
-.num{width:62px;height:50px;text-align:center;font-size:28px;font-weight:800;border:0;border-radius:12px;background:transparent;-moz-appearance:textfield}
+.num{flex:1;min-width:0;width:100%;height:54px;text-align:center;font-size:34px;font-weight:800;border:0;border-radius:12px;background:transparent;-moz-appearance:textfield}
 .num::-webkit-outer-spin-button,.num::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
 .num:focus{background:#f4f1fb}
-.plus{width:56px;height:56px;border-radius:18px;background:var(--c);color:#fff;font-size:32px;font-weight:700;line-height:1;box-shadow:0 8px 16px -8px var(--c)}
+.plus{flex:none;width:96px;height:56px;border-radius:18px;background:var(--c);color:#fff;font-size:32px;font-weight:700;line-height:1;box-shadow:0 8px 16px -8px var(--c)}
 .plus:active{transform:scale(.94);filter:brightness(.92)}
 
 .hint{margin:14px 4px 0;color:var(--mute);font-size:14px;line-height:1.5}
@@ -85,15 +86,10 @@ button:focus-visible,input:focus-visible{outline:3px solid var(--violet);outline
 .save{display:block;width:100%;margin-top:18px;padding:15px;border-radius:14px;background:linear-gradient(160deg,var(--orchid),var(--violet));color:#fff;font-weight:800;font-size:16px}
 .err{color:var(--bad);font-size:14px;font-weight:600;margin-top:8px;min-height:18px}
 
-@media (max-width:400px){
+@media (max-width:360px){
   .who h1{font-size:22px}
-  .card{padding:12px 10px 12px 12px;gap:8px}
-  .emoji{width:40px;height:40px;font-size:22px}
-  .nm b{font-size:15px}
-  .minus{width:34px;height:34px}
-  .num{width:48px;font-size:24px}
-  .plus{width:52px;height:52px}
-  .ctl{gap:4px}
+  .plus{width:84px}
+  .minus{width:48px}
 }
 @media (min-width:700px){
   .hero{padding-top:28px;padding-bottom:32px}
@@ -192,11 +188,11 @@ function render(){
   renderedIds = list.map(s => s.id).join(",");
   $("list").innerHTML = list.map(s => `
     <div class="card" style="--c:${s.color}">
-      <div class="emoji">${esc(s.emoji)}</div>
+      <div class="head"><div class="emoji">${esc(s.emoji)}</div>
       <div class="info">
         <div class="nm"><b>${esc(s.name)}</b><button class="i" type="button" data-info="${s.id}" aria-label="See dates for ${esc(s.name)}">i</button></div>
         <small id="d-${s.id}">Not saved yet</small>
-      </div>
+      </div></div>
       <div class="ctl">
         <button class="minus" type="button" data-minus="${s.id}" aria-label="One less ${esc(s.name)}">&minus;</button>
         <input class="num" id="n-${s.id}" data-id="${s.id}" type="number" inputmode="numeric" min="0" step="1" placeholder="0" aria-label="${esc(s.name)} pill count">
