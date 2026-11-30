@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>K V Balasubramanian: Health Dashboard</title>
+<link rel="icon" type="image/png" href="/favicon.png?v=2"> 
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7f8;--card:#fff;--ink:#14212b;--mut:#5d6f7b;--line:#dbe3e8;--acc:#0f766e;--bad:#d64545;--warn:#c98a0b;--ok:#1d9a6c;--band:rgba(29,154,108,.14);--proj:#5b5bd6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e161c;--card:#16222b;--ink:#e8eff3;--mut:#93a5b1;--line:#26363f;--acc:#3cc6b6;--bad:#ff7a7a;--warn:#f0b64a;--ok:#4fd1a1;--band:rgba(79,209,161,.16);--proj:#9a9aff}}
+:root[data-theme=dark]{--bg:#0e161c;--card:#16222b;--ink:#e8eff3;--mut:#93a5b1;--line:#26363f;--acc:#3cc6b6;--bad:#ff7a7a;--warn:#f0b64a;--ok:#4fd1a1;--band:rgba(79,209,161,.16);--proj:#9a9aff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 56px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+h1,h2,.big{font-family:Newsreader,Georgia,serif}
+header{background:var(--card);border-bottom:1px solid var(--line);padding:22px 16px 16px}
+.wrap{max-width:1040px;margin:0 auto}
+h1{margin:0;font-size:30px;line-height:1.1}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 16px;margin-top:14px;font-size:13px}
+.meta b{display:block;color:var(--mut);font-weight:500;font-size:12px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--card);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px 12px}
+nav a{white-space:nowrap;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:99px;background:var(--bg);font-size:13px}
+main{max-width:1040px;margin:0 auto;padding:12px 12px 48px}
+section{margin-top:26px}
+h2{font-size:23px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile .big{font-size:34px;line-height:1}
+.tile small{color:var(--mut);display:block;margin-top:4px}
+.tile .l{font-size:13px;color:var(--mut)}
+.bad{color:var(--bad)}.ok{color:var(--ok)}.warn{color:var(--warn)}
+ul.i{margin:0;padding-left:18px}ul.i li{margin:6px 0}
+.sc{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:13.5px}
+th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--card)}
+th{font-weight:600;color:var(--mut);font-size:12px}
+tr.g td{background:var(--bg);font-weight:600;text-align:left;color:var(--acc)}
+.pill{padding:2px 8px;border-radius:99px;font-size:12px;background:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:10px}
+.ch h3{margin:0;font-size:15px}.ch .eq{font-size:12px;color:var(--mut);margin:2px 0 4px}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--mut);font-size:9.5px;font-family:system-ui,sans-serif}
+.row{display:grid;grid-template-columns:1fr 90px;gap:8px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+.row:last-child{border:0}
+.rb{position:relative;height:8px;border-radius:4px;background:var(--bad);opacity:.9;grid-column:1/-1}
+.rb i{position:absolute;top:0;bottom:0;background:var(--ok);border-radius:4px}
+.rb u{position:absolute;top:-3px;width:4px;height:14px;background:var(--ink);border-radius:2px}
+.row .v{text-align:right;font-weight:600}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:14px}
+.tl div{margin:0 0 12px;position:relative}.tl div::before{content:"";position:absolute;left:-21px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px}
+@media(max-width:480px){h1{font-size:25px}.tile .big{font-size:29px}}
+</style></head><body>
+<header><div class="wrap">
+<h1>K V Balasubramanian</h1>
+<div class="meta"><div><b>Age / Sex</b>83 years, Male</div><div><b>UHID (Apollo)</b>AC01.0005497023</div><div><b>Patient ID (Cadabam’s)</b>24361</div><div><b>Referring doctors</b>Dr Steve Paul, Dr Harish K C</div><div><b>Labs</b>Aster JP Nagar, Apollo, Cadabam’s</div><div><b>Records</b>Nov 3, Nov 16, Nov 26, 2026</div><div><b>Diagnosis on file</b>Gastric adenocarcinoma, post gastrojejunostomy; liver cirrhosis</div></div>
+</div></header>
+<nav><a href="#now">Snapshot</a><a href="#table">All values</a><a href="#graphs">Graphs</a><a href="#predict">Predictions</a><a href="#panels">CBC, iron, thyroid</a><a href="#scan">MRCP scan</a><a href="#time">Timeline</a></nav>
+<main>
+<section id="now"><h2>Snapshot</h2><div class="tiles" id="tiles"></div>
+<div class="card" style="margin-top:10px"><ul class="i">
+<li><b>Bile duct enzymes are falling fast.</b> ALP dropped from 808 to 369 U/L (down 54% in 23 days) and GGT from 290 to 190 U/L (down 34% in 10 days). AST, ALT and bilirubin stayed normal throughout.</li>
+<li><b>Albumin dipped, then recovered.</b> 3.1, then 2.7 on Nov 16, then 3.3 on Nov 26. Still under the 3.5 floor.</li>
+<li><b>Kidneys are steady.</b> Creatinine 0.56, 0.66, 0.69. Urea peaked at 46 on Nov 16 and is back to 37.</li>
+<li><b>Uric acid is climbing</b> (3.9 to 5.6), phosphorus slipped just under range (2.5), calcium corrected (8.5 to 9.3).</li>
+<li><b>Blood count (Nov 3):</b> Hb 10.7, platelets 534, eosinophils 18%. <b>Iron (Nov 16):</b> iron 27, TIBC 193, saturation 14%.</li></ul></div></section>
+<section id="table"><h2>Every value, side by side</h2><div class="card sc"><table id="tb"></table></div></section>
+<section id="graphs"><h2>Trends with projection</h2><div class="grid" id="charts"></div>
+<p style="font-size:13px;color:var(--mut)">Solid dots are lab results. Dashed purple is the fitted trend carried forward to Dec 29. Green band is the reference range. The vertical line marks Nov 30.</p></section>
+<section id="predict"><h2>Where the trends lead</h2><div class="card sc"><table id="pr"></table></div></section>
+<section id="panels"><h2>Single-date panels</h2><div class="pg" id="pn"></div></section>
+<section id="scan"><h2>MRCP scan, Nov 16, 2026</h2><div class="card">
+<p style="margin-top:0">Cadabam’s Diagnostics. Reported by Dr Gautam Satya M, Dr Rithesh A R, Dr Shreyas R Cadabam. Indication: post palliative gastrojejunostomy for stomach adenocarcinoma, known liver cirrhosis without portal hypertension.</p>
+<ul class="i">
+<li><b>Duodenal diverticulum, 53 x 40 mm,</b> in the periampullary region with an air fluid level. It presses on the pancreatic head and the lower common bile duct.</li>
+<li><b>Bile duct widening above the block:</b> common hepatic duct 12.0 mm, proximal CBD 11.8 mm, mid CBD 7.8 mm, distal CBD narrowed to 3.2 mm. Right and left hepatic ducts mildly prominent (5.4 and 5.9 mm). Pancreatic duct normal at 1.5 mm. No filling defects in the CBD.</li>
+<li><b>Liver:</b> normal size (12 cm), subtle surface irregularity, mild chronic parenchymal disease. Simple cysts 11 x 11 mm (segment 6) and 7 x 7 mm (segment 2). Portal vein 12 mm.</li>
+<li><b>Gallbladder:</b> partly distended, wall 2.5 mm, no stones seen, no cholecystitis.</li>
+<li><b>Stomach:</b> circumferential thickening of the distal stomach and antrum up to 20 mm, consistent with the known adenocarcinoma. No outlet obstruction. Gastrojejunostomy site looks normal.</li>
+<li><b>Elsewhere:</b> kidneys and adrenals normal, no enlarged lymph nodes, moderate to gross ascites, moderate diffuse anasarca.</li></ul></div></section>
+<section id="time"><h2>Timeline</h2><div class="tl card">
+<div><b>Nov 3</b> Aster Labs: kidney panel, CBC, vitamin D, thyroid. ALP 808, Hb 10.7, platelets 534.</div>
+<div><b>Nov 16</b> Apollo: renal profile, liver panel, iron studies. Cadabam’s: MRCP. ALP 518, GGT 290, albumin 2.7.</div>
+<div><b>Nov 26</b> Aster Labs: kidney and liver panel. ALP 369, GGT 190, albumin 3.3.</div></div></section>
+</main>
+<script>
+var T=[0,13,23],DL=['Nov 3','Nov 16','Nov 26'],TD=27,
+D=[['Liver'],
+['ALP','U/L',[0,270],[808,518,369],'e'],['GGT','U/L',[0,60],[null,290,190],'e'],['AST','U/L',[0,40],[null,34,26],'l'],['ALT','U/L',[0,41],[null,27,17],'l'],['Bilirubin total','mg/dL',[.1,1.2],[null,.34,.261],'l'],['Bilirubin direct','mg/dL',[0,.3],[.1,.13,.13],'l'],
+['Protein'],['Total protein','g/dL',[6.4,8.3],[6.3,6.1,6.5],'l'],['Albumin','g/dL',[3.5,5.2],[3.1,2.7,3.3],'l'],['Globulin','g/dL',[2.3,3.5],[3.2,3.4,3.2],'l'],['A/G ratio','',[1,2],[.97,.8,1.03],'l'],
+['Kidney'],['Urea','mg/dL',[15,38.5],[35,46,37],'l'],['Creatinine','mg/dL',[0,1.2],[.56,.66,.69],'l'],['Uric acid','mg/dL',[3.4,7],[3.9,4.3,5.6],'l'],
+['Minerals and electrolytes'],['Calcium','mg/dL',[8.6,10.2],[8.5,null,9.3],'l'],['Phosphorus','mg/dL',[2.6,4.5],[3.1,null,2.5],'l'],['Sodium','mmol/L',[135,145],[136,138,139],'l'],['Potassium','mmol/L',[3.5,5.1],[4.5,4.1,4.5],'l'],['Chloride','mmol/L',[98,107],[100.9,105,102.6],'l']],
+CH=['ALP','GGT','Albumin','Urea','Creatinine','Uric acid','Calcium','Phosphorus'];
+function dt(d){return new Date(2026,10,3+d).toLocaleDateString('en-GB',{day:'numeric',month:'short'})}
+function st(v,r){return v<r[0]?'low':v>r[1]?'high':'ok'}
+function fit(v,m){var p=[];v.forEach(function(y,i){if(y!=null)p.push([T[i],m=='e'?Math.log(y):y])});var n=p.length,mx=0,my=0,sxy=0,sxx=0;p.forEach(function(q){mx+=q[0]/n;my+=q[1]/n});p.forEach(function(q){sxy+=(q[0]-mx)*(q[1]-my);sxx+=(q[0]-mx)*(q[0]-mx)});var b=sxy/sxx,a=my-b*mx;
+if(m=='e')return{f:function(t){return Math.exp(a+b*t)},eq:Math.exp(a).toFixed(0)+' · e^(−'+(-b).toFixed(3)+'t), half-life '+(Math.LN2/-b).toFixed(0)+' days'};
+return{f:function(t){return a+b*t},eq:a.toFixed(2)+(b<0?' − ':' + ')+Math.abs(b).toFixed(3)+'t'}}
+function last(v){for(var i=2;i>=0;i--)if(v[i]!=null)return v[i]}
+function first(v){for(var i=0;i<3;i++)if(v[i]!=null)return v[i]}
+function n(v){return v>=100?Math.round(v):v>=10?v.toFixed(1):v.toFixed(2).replace(/0$/,'')}
+function find(nm){return D.filter(function(d){return d[0]==nm})[0]}
+var C={ok:'ok',high:'bad',low:'bad'};
+// tiles
+var tl=[['ALP','U/L'],['GGT','U/L'],['Albumin','g/dL']].map(function(k){var d=find(k[0]),l=last(d[3]),f=first(d[3]),c=Math.round((l-f)/f*100);return '<div class="card tile"><div class="l">'+k[0]+' ('+k[1]+')</div><div class="big '+C[st(l,d[2])]+'">'+l+'</div><small>from '+f+', '+(c>0?'up ':'down ')+Math.abs(c)+'%</small></div>'});
+tl.push('<div class="card tile"><div class="l">Hemoglobin (g/dL)</div><div class="big bad">10.7</div><small>Nov 3, normal 13 to 17</small></div>','<div class="card tile"><div class="l">Platelets (K/µL)</div><div class="big bad">534</div><small>Nov 3, normal 150 to 400</small></div>','<div class="card tile"><div class="l">Eosinophils (%)</div><div class="big bad">18</div><small>Nov 3, normal 1 to 6</small></div>');
+tiles.innerHTML=tl.join('');
+// table
+var h='<tr><th>Test</th>'+DL.map(function(x){return '<th>'+x+'</th>'}).join('')+'<th>Range</th><th>Change</th><th>Now</th></tr>';
+D.forEach(function(d){if(d.length==1){h+='<tr class="g"><td colspan="7">'+d[0]+'</td></tr>';return}
+var l=last(d[3]),f=first(d[3]),c=(l-f)/f*100,s=st(l,d[2]);
+h+='<tr><td>'+d[0]+' <small style="color:var(--mut)">'+d[1]+'</small></td>'+d[3].map(function(v){return '<td class="'+(v==null?'':C[st(v,d[2])])+'">'+(v==null?'·':v)+'</td>'}).join('')+'<td>'+(d[2][0]?d[2][0]+' to ':'under ')+d[2][1]+'</td><td>'+(c>0?'▲ ':c<0?'▼ ':'')+Math.abs(c).toFixed(0)+'%</td><td><span class="pill '+C[s]+'">'+(s=='ok'?'in range':s)+'</span></td></tr>'});
+tb.innerHTML=h;
+// charts
+function chart(d){var r=d[2],v=d[3],F=fit(v,d[4]),W=320,H=175,L=30,R=10,P=14,B=24,X0=-2,X1=58,lo=1e9,hi=-1e9,i,t;
+v.forEach(function(y){if(y!=null){lo=Math.min(lo,y);hi=Math.max(hi,y)}});for(t=0;t<=56;t+=4){var y=F.f(t);lo=Math.min(lo,y);hi=Math.max(hi,y)}
+lo=Math.min(lo,r[0]||lo);hi=Math.max(hi,r[1]);var pd=(hi-lo)*.1;lo=Math.max(0,lo-pd);hi+=pd;
+function x(t){return L+(t-X0)/(X1-X0)*(W-L-R)}function yy(a){return P+(1-(a-lo)/(hi-lo))*(H-P-B)}
+function cl(a){return Math.min(hi,Math.max(lo,a))}
+var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+d[0]+' trend">',b0=yy(cl(r[0])),b1=yy(cl(r[1]));
+s+='<rect x="'+L+'" y="'+b1+'" width="'+(W-L-R)+'" height="'+Math.max(0,b0-b1)+'" fill="var(--band)"/>';
+for(i=0;i<=3;i++){var g=lo+(hi-lo)*i/3;s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+yy(g)+'" y2="'+yy(g)+'" stroke="var(--line)"/><text x="'+(L-4)+'" y="'+(yy(g)+3)+'" text-anchor="end">'+n(g)+'</text>'}
+[0,13,23,41,56].forEach(function(q){s+='<text x="'+x(q)+'" y="'+(H-8)+'" text-anchor="middle">'+dt(q)+'</text>'});
+s+='<line x1="'+x(TD)+'" x2="'+x(TD)+'" y1="'+P+'" y2="'+(H-B)+'" stroke="var(--mut)" stroke-dasharray="2 3"/>';
+var pa='',pb='';for(t=0;t<=56;t+=2){var seg=x(t)+','+yy(cl(F.f(t)))+' ';if(t<=23)pa+=seg;if(t>=23)pb+=seg}
+s+='<polyline points="'+pa+'" fill="none" stroke="var(--acc)" stroke-width="1.5" opacity=".35"/><polyline points="'+pb+'" fill="none" stroke="var(--proj)" stroke-width="2" stroke-dasharray="5 4"/>';
+var pts=[];v.forEach(function(y,i){if(y!=null)pts.push(x(T[i])+','+yy(y))});s+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="var(--acc)" stroke-width="2.2"/>';
+v.forEach(function(y,i){if(y!=null)s+='<circle cx="'+x(T[i])+'" cy="'+yy(y)+'" r="4" fill="var(--card)" stroke="var(--'+(st(y,r)=='ok'?'ok':'bad')+')" stroke-width="2.5"/><text x="'+x(T[i])+'" y="'+(yy(y)-8)+'" text-anchor="middle" style="fill:var(--ink);font-weight:600">'+y+'</text>'});
+var e=F.f(56);s+='<circle cx="'+x(56)+'" cy="'+yy(cl(e))+'" r="3.5" fill="var(--proj)"/><text x="'+(x(56)-4)+'" y="'+(yy(cl(e))-7)+'" text-anchor="end" style="fill:var(--proj);font-weight:600">'+n(e)+'</text>';
+return '<div class="card ch"><h3>'+d[0]+' <small style="color:var(--mut);font-weight:400">'+d[1]+'</small></h3><div class="eq">y(t) = '+F.eq+'</div>'+s+'</svg></div>'}
+charts.innerHTML=CH.map(function(k){return chart(find(k))}).join('');
+// predictions
+var p='<tr><th>Test</th><th>Now</th><th>Dec 14</th><th>Dec 29</th><th>Where it leads</th></tr>';
+D.forEach(function(d){if(d.length==1)return;var c=d[3].filter(function(y){return y!=null}).length;if(c<2)return;
+var F=fit(d[3],d[4]),l=last(d[3]),s0=st(l,d[2]),hit=null,t;for(t=24;t<=150;t++){if(st(F.f(t),d[2])!=s0){hit=t;break}}
+var a=F.f(41),b=F.f(56),msg;
+if(s0=='ok')msg=hit?'<span class="warn">Crosses to '+st(F.f(hit),d[2])+' about '+dt(hit)+'</span>':'<span class="ok">Stays in range</span>';
+else msg=hit?'<span class="ok">Back in range about '+dt(hit)+'</span>':'<span class="bad">Stays '+s0+' through Dec 29</span>';
+p+='<tr><td>'+d[0]+'</td><td class="'+C[s0]+'">'+l+'</td><td class="'+C[st(a,d[2])]+'">'+n(a)+'</td><td class="'+C[st(b,d[2])]+'">'+n(b)+'</td><td style="text-align:left">'+msg+'</td></tr>'});
+pr.innerHTML=p;
+// panels
+var PN=[['Blood count, Nov 3',[['Hemoglobin','g/dL',13,17,10.7],['RBC count','mil/µL',4.5,5.5,3.64],['PCV','%',40,50,34],['MCV','fl',83,101,93.5],['MCH','pg',27,32,29.3],['MCHC','g/dL',31.5,34.5,31.5],['RDW-CV','%',11,15,14.7],['WBC','K/µL',4,11,6.22],['Neutrophils','%',40,80,30.3],['Lymphocytes','%',20,40,38.1],['Monocytes','%',2,10,13.1],['Eosinophils','%',1,6,18],['Abs. eosinophils','K/µL',.02,.5,1.12],['Abs. neutrophils','K/µL',2,7,1.88],['Platelets','K/µL',150,400,534],['MPV','fl',8,11,9.5],['PDW','%',8.5,14.1,15.8]]],
+['Iron studies, Nov 16',[['Iron','µg/dL',70,180,27],['TIBC','µg/dL',250,450,193],['Transferrin sat.','%',20,55,14],['Transferrin','mg/dL',200,360,141],['UIBC','µg/dL',155,300,166]]],
+['Vitamin D, thyroid, other',[['Vitamin D 25-OH (Nov 3)','ng/mL',30,100,17.58],['T3 total (Nov 3)','ng/mL',.8,2,.618],['T4 total (Nov 3)','µg/dL',5.1,14.1,9.53],['TSH (Nov 3)','µIU/mL',.5,8.9,5.77],['Glucose (Nov 16)','mg/dL',70,140,75],['Bicarbonate (Nov 16)','mmol/L',21,31,29]]]];
+pn.innerHTML=PN.map(function(g){return '<div class="card"><h3 style="margin:0 0 4px;font-size:16px">'+g[0]+'</h3>'+g[1].map(function(q){var lo=q[2],hi=q[3],v=q[4],sp=hi-lo,mn=lo-sp*.5,mxx=hi+sp*.5,f=function(a){return Math.min(100,Math.max(0,(a-mn)/(mxx-mn)*100))},s=v<lo?'low':v>hi?'high':'ok';
+return '<div class="row"><div>'+q[0]+' <small style="color:var(--mut)">'+q[1]+'</small></div><div class="v '+C[s]+'">'+v+'</div><div class="rb"><i style="left:'+f(lo)+'%;width:'+(f(hi)-f(lo))+'%"></i><u style="left:calc('+f(v)+'% - 2px)"></u></div></div>'}).join('')+'</div>'}).join('');
+</script></body></html>
