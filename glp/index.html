@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GLP-1 Treatment Differentiator</title>
+<link rel="icon" type="image/png" href="/favicon.png?v=2"> 
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&amp;family=Fira+Sans:ital,wght@0,400;0,600;0,700;1,400&amp;display=swap" rel="stylesheet">
+<style>
+@page{size:595.92pt 842.88pt;margin:0}
+:root{--ink:#23272D;--muted:#454F5E;--grey:#6A6E75;--rule:#D8D6D0;--cream:#F5F2EA;--green:#2E6B5C;--gtint:#E3EDE8;--terra:#A85530;--ttint:#F5E8E1;--desk:#E6E4DF}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#2A2C30}}
+:root[data-theme="dark"]{--desk:#2A2C30}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--desk)}
+body{background:var(--desk);font-family:'Crimson Text',Georgia,serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:24px 0}
+.page{width:595.92pt;height:842.88pt;position:relative;overflow:hidden;background:#fff;margin:0 auto 24px;box-shadow:0 2px 14px rgba(0,0,0,.18);zoom:var(--z,1)}
+@media print{html,body{background:#fff;padding:0}.page{margin:0;box-shadow:none;zoom:1;page-break-after:always}.page:last-child{page-break-after:auto}}
+a{color:inherit;text-decoration:none}
+/* absolute-layout pages */
+.abs .t{position:absolute;margin:0}
+.abs .bx{position:absolute}
+.abs .rule{background:var(--rule)}
+.abs .ol{border:.75pt solid var(--rule)}
+.abs .dg{position:absolute;overflow:visible}
+.abs .hd{display:flex;justify-content:space-between;font-family:'Fira Sans';font-size:6.8pt;line-height:9pt;color:var(--grey);width:487.4pt!important}
+.abs .hd .hl{letter-spacing:.14em}
+.abs .pn{font-family:'Fira Sans';font-size:7.4pt;line-height:9pt;color:var(--grey);text-align:right}
+.abs .lbl{font-family:'Fira Sans';font-weight:600;font-size:7pt;line-height:9pt;letter-spacing:.10em;color:var(--terra);text-transform:uppercase}
+.abs .lbl2{font-family:'Fira Sans';font-weight:600;font-size:6.8pt;line-height:9pt;letter-spacing:.10em;color:#E0A98A;text-transform:uppercase}
+.abs .ttl{font-weight:600;font-size:29pt;line-height:31.5pt}
+.abs .lead{font-style:italic;font-size:12.5pt;line-height:18.7pt}
+.abs .h2{font-weight:600;font-size:15pt;line-height:18pt}
+.abs .h20{font-weight:600;font-size:20pt;line-height:24pt}
+.abs .h19{font-weight:600;font-size:19pt;line-height:22pt;color:#fff}
+.abs .p{font-size:11pt;line-height:15.7pt}
+.abs .p b,.abs .p104 b{font-weight:600}
+.abs .p104{font-size:10.4pt;line-height:14.8pt}
+.abs .p115{font-size:11.5pt;line-height:17.25pt}
+.abs .p115 b{font-weight:700;color:var(--green)}
+.abs .cap{font-family:'Fira Sans';font-size:7.4pt;line-height:11.2pt;color:var(--grey)}
+.abs .f86{font-family:'Fira Sans';font-size:8.6pt;line-height:12.7pt}
+.abs .f86.inv{color:#D6D9DE}
+.abs .f82{font-family:'Fira Sans';font-size:8.2pt;line-height:12pt}
+.abs .f79{font-family:'Fira Sans';font-size:7.9pt;line-height:11.2pt;color:var(--muted)}
+.abs .f74{font-family:'Fira Sans';font-size:7.4pt;line-height:9pt}
+.abs .b{font-weight:600}
+.abs .th{font-family:'Fira Sans';font-weight:600;font-size:8pt;line-height:10pt;color:#fff}
+.abs .big{font-weight:600;font-size:22pt;line-height:24pt}
+.abs sup{font-family:'Fira Sans';font-weight:600;font-size:.72em;color:var(--terra);line-height:0;vertical-align:.7em;margin-left:1pt}
+.abs .card{background:#fff;border:.75pt solid var(--rule);padding:8.6pt 9.2pt 0 8.45pt}
+.abs .card.hl{background:var(--gtint);border-color:var(--green)}
+.abs .cl{font-family:'Fira Sans';font-weight:600;font-size:6.8pt;line-height:9pt;letter-spacing:.12em;color:var(--terra);text-transform:uppercase}
+.abs .ct{font-family:'Fira Sans';font-weight:600;font-size:8.8pt;line-height:13.5pt;margin-top:3.1pt}
+.abs .cd{font-family:'Fira Sans';font-size:8pt;line-height:11.2pt;color:var(--muted);margin-top:4.1pt}
+.abs .card2{background:var(--cream);border-top:1.5pt solid var(--green);padding:7.6pt 10pt 0 8.8pt}
+.abs .ct2{font-family:'Fira Sans';font-weight:700;font-size:8.8pt;line-height:12pt}
+.abs .cd2{font-family:'Fira Sans';font-size:8pt;line-height:11.3pt;color:var(--muted);margin-top:3.8pt}
+.abs .cd2a{font-family:'Fira Sans';font-size:8pt;line-height:11.3pt;color:var(--muted)}
+.abs .card3{background:#fff;border:.75pt solid var(--rule);padding:7.4pt 9.2pt 0}
+.abs .card3.hl{background:var(--gtint);border-color:var(--green)}
+.abs .ct3{font-family:'Fira Sans';font-weight:700;font-size:8.6pt;line-height:12pt}
+.abs .cd3{font-family:'Fira Sans';font-size:8.2pt;line-height:11.8pt;color:var(--muted);margin-top:.6pt}
+.abs .rn{font-family:'Fira Sans';font-weight:600;font-size:7.9pt;line-height:11.2pt;color:var(--terra)}
+.abs .rt{font-family:'Fira Sans';font-size:7.9pt;line-height:11.2pt;color:var(--muted)}
+.abs .rt a{display:block;font-size:7.2pt;line-height:9.8pt;color:var(--green);margin-top:1.3pt}
+
+/* Section 2 flowchart */
+.abs .p5f{position:absolute;left:54pt;width:487.5pt}
+.p5f .fh,.p5f .fr{display:grid;grid-template-columns:74pt 16pt 1fr 30pt 1fr;align-items:stretch}
+.p5f .fh{margin-bottom:6pt}
+.p5f .fh>div{font-family:'Fira Sans';font-weight:600;font-size:7.6pt;line-height:10pt;color:#fff;padding:5pt 7pt;border-radius:2pt}
+.p5f .fh>div:empty{background:none!important}
+.p5f .fr{margin-bottom:7pt}
+.p5f .frole{background:var(--ink);color:#fff;font-family:'Fira Sans';font-weight:600;font-size:8.2pt;line-height:11pt;padding:8pt 7pt;border-radius:2pt;display:flex;flex-direction:column;justify-content:center}
+.p5f .fn{display:inline-flex;width:13pt;height:13pt;border-radius:50%;background:var(--terra);color:#fff;font-size:7pt;align-items:center;justify-content:center;margin-bottom:4pt}
+.p5f .ar{width:14pt;height:10pt;align-self:center;justify-self:center}
+.p5f .fx{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2pt}
+.p5f .fx span{font-family:'Fira Sans';font-weight:600;font-size:6pt;letter-spacing:.1em;color:var(--terra)}
+.p5f .fx .ar{width:20pt;height:12pt}
+.p5f .ftoday,.p5f .foss{font-family:'Fira Sans';font-size:7.9pt;line-height:11pt;padding:7pt 8pt;border-radius:2pt}
+.p5f .ftoday{background:var(--cream);border:.75pt solid var(--rule);color:var(--ink)}
+.p5f .foss{background:var(--ttint);border:.75pt solid #E6C7B6;border-left:3pt solid var(--terra);color:var(--ink)}
+.p5f sup{font-family:'Fira Sans';font-weight:600;font-size:.72em;color:var(--terra);line-height:0;vertical-align:.5em;margin-left:1pt;white-space:nowrap}
+.p5f .fh2{font-weight:600;font-size:15pt;line-height:18pt;margin:14pt 0 8pt}
+.p5f .ftiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8.6pt}
+.p5f .ftile{border:.75pt solid var(--rule);padding:8pt 9pt 9pt}
+.p5f .fbig{font-weight:600;font-size:22pt;line-height:24pt;color:var(--terra)}
+.p5f .fdesc{font-family:'Fira Sans';font-size:7.9pt;line-height:11.2pt;color:var(--muted);margin-top:2pt}
+.p5f .fcall{margin-top:12pt;background:var(--cream);border-left:3pt solid var(--green);padding:9pt 13.5pt 9pt 11.8pt;font-size:11pt;line-height:15.7pt}
+
+/* flow-layout pages */
+.flow{padding:82pt 54pt 0 54pt}
+.flow .hdr{position:absolute;left:54pt;right:54.4pt;top:50pt;display:flex;justify-content:space-between;font-family:'Fira Sans';font-size:6.8pt;color:var(--grey)}
+.flow .hdr .l{letter-spacing:.14em}
+.flow .hdr::after{content:"";position:absolute;left:0;right:0;top:13pt;border-top:.75pt solid var(--rule)}
+.flow .ftr{position:absolute;left:54pt;right:54.4pt;top:795pt;border-top:.75pt solid var(--rule);text-align:right;font-family:'Fira Sans';font-size:7.4pt;color:var(--grey);padding-top:6pt}
+.flow .label{font-family:'Fira Sans';font-weight:600;font-size:7pt;letter-spacing:.14em;color:var(--terra);text-transform:uppercase}
+.flow h1{font-weight:600;font-size:29pt;line-height:1.15;margin-top:10pt;padding-bottom:6pt;border-bottom:.75pt solid var(--rule)}
+.flow .lead{font-style:italic;font-size:12.5pt;line-height:18.7pt;margin-top:12pt}
+.flow h2{font-weight:600;font-size:15pt;line-height:1.2;margin:20pt 0 6pt}
+.flow p.body{font-size:11pt;line-height:16.5pt}
+.flow .sub{font-family:'Fira Sans';font-weight:600;font-size:7pt;letter-spacing:.12em;color:var(--green);text-transform:uppercase;margin:16pt 0 8pt}
+.flow .callout{background:var(--gtint);border-left:3pt solid var(--green);padding:10pt 14pt;font-size:11pt;line-height:16.5pt;margin-top:14pt}
+.flow .callout.cream{background:var(--cream)}
+.flow .callout.terra{background:var(--ttint);border-left-color:var(--terra)}
+.flow .callout b{font-weight:600}
+.flow .caption{font-family:'Fira Sans';font-size:7pt;color:var(--grey);margin-top:6pt;line-height:1.45}
+.flow svg text{font-family:'Fira Sans'}
+.flow .ud{display:grid;grid-template-columns:1fr 62pt 1fr;align-items:center;margin-top:12pt}
+.flow .panel{padding:10pt 12pt 12pt}
+.flow .panel.up{background:var(--gtint)}
+.flow .panel.down{background:var(--cream)}
+.flow .panel .ph{font-family:'Fira Sans';font-weight:600;font-size:7pt;letter-spacing:.12em}
+.flow .panel.up .ph{color:var(--green)}
+.flow .panel.down .ph{color:var(--terra)}
+.flow .panel .ps{font-style:italic;font-size:10pt;color:var(--muted);margin:1pt 0 8pt}
+.flow .chip{font-family:'Fira Sans';font-weight:600;font-size:8pt;text-align:center;padding:6pt 4pt;background:#fff;margin-top:5pt}
+.flow .panel.up .chip{border:.9pt solid var(--green);color:var(--green)}
+.flow .panel.down .chip{border:.75pt solid var(--rule);color:var(--ink)}
+.flow .three{display:grid;grid-template-columns:repeat(3,1fr);gap:8pt;margin-top:10pt}
+.flow .three>div{border:.75pt solid var(--rule);padding:9pt 10pt}
+.flow .three .k{font-family:'Fira Sans';font-weight:600;font-size:8.2pt;margin-bottom:3pt}
+.flow .three .v{font-family:'Fira Sans';font-size:7.9pt;color:var(--muted);line-height:1.45}
+.flow .three>div.hl{background:var(--gtint);border-color:var(--green)}
+.flow table{width:100%;border-collapse:collapse;margin-top:12pt;font-family:'Fira Sans';font-size:7.9pt;line-height:1.42}
+.flow th{font-weight:600;font-size:7.6pt;color:#fff;background:var(--ink);text-align:left;padding:6pt 8pt;letter-spacing:.02em}
+.flow th.t{background:var(--terra)}
+.flow td{padding:5.5pt 8pt;border-bottom:.75pt solid var(--rule);vertical-align:top;color:var(--muted)}
+.flow td:first-child{font-weight:600;color:var(--ink);background:var(--cream)}
+.flow td:last-child{color:var(--ink)}
+.flow .src{font-family:'Fira Sans';font-size:6.8pt;color:var(--grey);line-height:1.45;margin-top:8pt}</style></head>
+<body>
+<section class="page abs" aria-label="Page 1"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">1</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">What sets us apart</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">Before the gut complains</h1><div class="bx rule" style="left:54pt;top:133.5pt;width:487.50pt;height:0.70pt;"></div><p class="t lead" style="left: 54pt; width: 487.5pt; top: 142.93pt;">The Host builds the diet and movement plan. OSS runs the gut simulation and guides the team on what that plan will do before the patient takes it.</p><h2 class="t h2" style="left: 54pt; width: 487.5pt; top: 193.5pt;">Who is involved</h2><div class="bx " style="left:54pt;top:219pt;width:53.20pt;height:37.50pt;background:#F5F2EA"></div><div class="bx " style="left:54pt;top:256.5pt;width:53.20pt;height:24.70pt;background:#F5F2EA"></div><div class="bx " style="left:54pt;top:281.2pt;width:53.20pt;height:38.30pt;background:#F5F2EA"></div><div class="bx rule" style="left:54pt;top:255.7pt;width:487.50pt;height:0.80pt;"></div><div class="bx rule" style="left:54pt;top:281.2pt;width:487.50pt;height:0.80pt;"></div><div class="bx rule" style="left:54pt;top:318.7pt;width:487.50pt;height:0.80pt;"></div><div class="t f86 b" style="left: 61.8pt; width: 45pt; top: 225.09pt;">Host</div><div class="t f86" style="left: 115.5pt; width: 418pt; top: 225.52pt;">Ms Neela's company (MS NELA). Dietitian, nutritionist, physiotherapy and obesity care. Builds the diet, targets and movement plan.</div><div class="t f86 b" style="left: 61.8pt; width: 45pt; top: 262.59pt;">USC</div><div class="t f86" style="left: 115.5pt; width: 418pt; top: 263.02pt;">US clinic. Keeps every dose decision on the medication, including the GLP-1.</div><div class="t f86 b" style="left: 61.8pt; width: 45pt; top: 288.09pt;">OSS</div><div class="t f86" style="left: 115.5pt; width: 418pt; top: 288.52pt;">Orcasho Scientific Solutions. The gastro-tract simulation and absorption layer. OSS clinicians decide the supplement combination.</div><h2 class="t h2" style="left: 54pt; width: 487.5pt; top: 338.3pt;">What Orcasho is</h2><div class="bx " style="left:54pt;top:363.7pt;width:487.50pt;height:96.80pt;background:#E3EDE8"></div><div class="bx " style="left:54pt;top:363.7pt;width:3.00pt;height:96.80pt;background:#2E6B5C"></div><div class="t p" style="left: 68.8pt; width: 459pt; top: 372.36pt;"><b>Orcasho is a model-based closed-loop control system for the gastro tract.</b> Patient feedback goes into a model that simulates the gut state and predicts the combination that moves it toward a stable target. A clinician signs it, and the next round of feedback closes the loop. Chronic care treats gut dysfunction as a symptom to suppress. Orcasho treats it as something to steer continuously, which a fixed protocol cannot do.</div><svg class="dg" style="left:54pt;top:470.2pt;width:487.6pt;height:261.2pt" viewBox="54 470.2 487.6 261.2" aria-hidden="true"><rect x="54" y="470.2" width="487.60" height="261.20" rx="0" fill="#F5F2EA"></rect><g fill="none" stroke="#2E6B5C" stroke-width="1.5"><path d="M141.1 564.3 C141.1 520 175 499.9 226 499.9"></path><path d="M363.1 499.9 C420 499.9 463.2 515 463.2 557"></path><path d="M463.2 609.5 C463.2 650 435 668.8 368 668.8"></path><path d="M232.5 668.8 C175 668.8 141.1 650 141.1 612"></path></g><g fill="#2E6B5C"><path d="M222.7 493.8 L234.9 499.9 L222.7 505.9Z"></path><path d="M457.1 554.5 L469.3 554.5 L463.2 566.7Z"></path><path d="M372.8 662.7 L360.6 668.8 L372.8 674.8Z"></path><path d="M135 615.8 L147.2 615.8 L141.1 603.6Z"></path></g><rect x="232.5" y="477.2" width="130.60" height="45.30" rx="3" fill="#fff" stroke="#2E6B5C" stroke-width="1"></rect><rect x="397.9" y="564.3" width="130.60" height="45.20" rx="3" fill="#fff" stroke="#2E6B5C" stroke-width="1"></rect><rect x="232.5" y="646.1" width="130.60" height="45.30" rx="3" fill="#fff" stroke="#2E6B5C" stroke-width="1"></rect><rect x="67.1" y="564.3" width="148.00" height="45.20" rx="3" fill="#fff" stroke="#2E6B5C" stroke-width="1"></rect><circle cx="297.8" cy="584.3" r="43.1" fill="#E3EDE8" stroke="#2E6B5C" stroke-width="1"></circle><g fill="#A85530"><rect x="296.9" y="695.7" width="1.8" height="3.5"></rect><rect x="296.9" y="701.8" width="1.8" height="3.5"></rect><path d="M291.7 702.9 L297.8 690.7 L303.9 702.9Z"></path></g><rect x="158.5" y="705.3" width="278.60" height="20.90" rx="10.45" fill="#F5E8E1" stroke="#A85530" stroke-width="1"></rect><text x="281.76" y="492.01" font-family="Fira Sans" font-size="6.96" font-weight="600" fill="#2E6B5C" textLength="31.34" lengthAdjust="spacing">2 MODEL</text>
+<text x="246.21" y="504.20" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="103.15" lengthAdjust="spacing">Reads the gut state, predicts</text>
+<text x="250.06" y="514.64" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="95.43" lengthAdjust="spacing">the best next combination</text>
+<text x="284.44" y="576.46" font-family="Fira Sans" font-size="6.52" font-weight="600" fill="#2E6B5C" textLength="25.91" lengthAdjust="spacing">TARGET</text>
+<text x="119.26" y="579.07" font-family="Fira Sans" font-size="6.96" font-weight="600" fill="#2E6B5C" textLength="42.92" lengthAdjust="spacing">1 FEEDBACK</text>
+<text x="444.89" y="579.07" font-family="Fira Sans" font-size="6.96" font-weight="600" fill="#2E6B5C" textLength="35.91" lengthAdjust="spacing">3 DOCTOR</text>
+<text x="266.08" y="590.39" font-family="Crimson Text" font-size="13.06" font-weight="600" fill="#23272D" textLength="63.39" lengthAdjust="spacing">A stable gut</text>
+<text x="99.80" y="591.26" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="82.54" lengthAdjust="spacing">Scores and own words,</text>
+<text x="423.81" y="591.26" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="78.78" lengthAdjust="spacing">An OSS clinician signs</text>
+<text x="116.64" y="601.71" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="48.87" lengthAdjust="spacing">every 20 days</text>
+<text x="274.08" y="601.71" font-family="Fira Sans" font-size="6.52" font-weight="400" fill="#454F5E" textLength="47.41" lengthAdjust="spacing">held every cycle</text>
+<text x="410.61" y="601.71" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="105.18" lengthAdjust="spacing">the supplement combination</text>
+<text x="279.26" y="660.91" font-family="Fira Sans" font-size="6.96" font-weight="600" fill="#2E6B5C" textLength="36.36" lengthAdjust="spacing">4 PATIENT</text>
+<text x="248.83" y="673.10" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="97.88" lengthAdjust="spacing">Takes it and lives normally.</text>
+<text x="261.46" y="683.54" font-family="Fira Sans" font-size="8.00" font-weight="400" fill="#23272D" textLength="72.65" lengthAdjust="spacing">The gut state moves</text>
+<text x="194.81" y="719.24" font-family="Fira Sans" font-size="7.48" font-weight="600" fill="#A85530" textLength="205.94" lengthAdjust="spacing">Pushing the gut off target: food, medicines, hormones, travel</text></svg><div class="t cap" style="left: 54pt; width: 487.5pt; top: 739.59pt;">One cycle, repeated for as long as the patient is on the programme. The loop re-tunes itself every time food, medicines, hormones or travel change.</div></section>
+<section class="page abs" aria-label="Page 2"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">2</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">Section 1</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">The idea in brief</h1><div class="bx rule" style="left:54pt;top:133.5pt;width:487.50pt;height:0.70pt;"></div><p class="t p" style="left: 54pt; width: 487.5pt; top: 139.86pt;">GLP-1 receptor agonists and dual GIP/GLP-1 agonists work by slowing the stomach. That one action reaches every stop of the gastro tract: acid and food stay in the stomach longer, the handoff to the duodenum changes pace, transit through the small intestine slows while patients eat less, and the colon tips toward constipation or diarrhea. Nausea, vomiting, diarrhea and constipation lead the adverse events in the pivotal trials.</p><p class="t p" style="left: 54pt; width: 487.5pt; top: 208.86pt;">Orcasho reads the gastro tract as a chemical system: four pH-defined stops, fifteen chemical markers, and a state that can be steered by choosing compounds (supplements) that move it the right way. Every 20 days the patient reports back, the model re-reads the state, and a doctor signs the next combination. The patient keeps their medicines, including the GLP-1, and, where the team agrees, eats without dietary restriction.</p><div class="bx " style="left:54pt;top:282pt;width:487.50pt;height:64.50pt;background:#F5E8E1"></div><div class="bx " style="left:54pt;top:282pt;width:3.00pt;height:64.50pt;background:#A85530"></div><div class="t p" style="left: 68.8pt; width: 459pt; top: 290.66pt;">The loop does not care which drug created the instability. It reads the state of the gastro tract and corrects toward a stable profile. We already do this for patients carrying metformin, tamoxifen, thyroid medicines, immunosuppressants and years of PPIs. GLP-1 is one more stream into the same entry point.</div><div class="bx " style="left:54pt;top:357pt;width:487.50pt;height:96.00pt;background:#E3EDE8"></div><div class="bx " style="left:54pt;top:357pt;width:3.00pt;height:96.00pt;background:#2E6B5C"></div><div class="t p" style="left: 68.8pt; width: 459pt; top: 365.66pt;"><b>The core differentiator.</b> OSS can simulate anything that enters the gastro tract: a drug, a food, a supplement, a whole meal plan. Each one is written in the same chemical language and run stop by stop through the gut. OSS then informs the Host of the likely effect, so the plan can be adjusted before the patient takes it. Dietitians, nutritionists, physiotherapists and obesity managers do not have this today. With OSS informing the Host, they will.</div><h2 class="t h2" style="left: 54pt; width: 487.5pt; top: 468pt;">How the model learned the real gut</h2><svg class="dg" style="left:54pt;top:493.5pt;width:487.6pt;height:257.7pt" viewBox="54 493.5 487.6 257.7" aria-hidden="true"><rect x="54" y="493.5" width="487.60" height="257.70" rx="0" fill="#F5F2EA"></rect><rect x="67.1" y="500.5" width="148.00" height="67.90" rx="3" fill="#fff" stroke="#D8D6D0" stroke-width="0.75"></rect><rect x="223.8" y="500.5" width="148.00" height="67.90" rx="3" fill="#fff" stroke="#D8D6D0" stroke-width="0.75"></rect><rect x="380.5" y="500.5" width="148.00" height="67.90" rx="3" fill="#fff" stroke="#D8D6D0" stroke-width="0.75"></rect><rect x="67.1" y="500.5" width="148.00" height="3.40" rx="0" fill="#2E6B5C"></rect><rect x="223.8" y="500.5" width="148.00" height="3.40" rx="0" fill="#454F5E"></rect><rect x="380.5" y="500.5" width="148.00" height="3.40" rx="0" fill="#A85530"></rect><g fill="none" stroke="#454F5E" stroke-width="1.2"><path d="M141.1 568.4 C141.1 596 200 596 279 607.8"></path><path d="M454.5 568.4 C454.5 596 395 596 316 607.8"></path><line x1="297.8" y1="568.4" x2="297.8" y2="600"></line><line x1="297.8" y1="662.4" x2="297.8" y2="684"></line></g><g fill="#454F5E"><path d="M278.1 600.2 L283.8 609.5 L272.9 608.4Z"></path><path d="M302.7 597.1 L297.8 606.9 L292.9 597.1Z"></path><path d="M322.7 608.4 L311.8 609.5 L317.5 600.2Z"></path><path d="M302.7 680.7 L297.8 690.5 L292.9 680.7Z"></path></g><rect x="184.6" y="608.4" width="226.40" height="54.00" rx="27" fill="#F5E8E1" stroke="#A85530" stroke-width="1"></rect><rect x="106.2" y="690.3" width="383.10" height="55.70" rx="4" fill="#23272D"></rect><text x="110.18" y="519.61" font-family="Fira Sans" font-size="6.61" font-weight="600" fill="#2E6B5C" textLength="61.08" lengthAdjust="spacing">1 THE CHEMISTRY</text>
+<text x="262.39" y="519.61" font-family="Fira Sans" font-size="6.61" font-weight="600" fill="#454F5E" textLength="70.08" lengthAdjust="spacing">2 ACADEMIC VALUES</text>
+<text x="420.76" y="519.61" font-family="Fira Sans" font-size="6.61" font-weight="600" fill="#A85530" textLength="66.77" lengthAdjust="spacing">3 THE REAL WORLD</text>
+<text x="98.15" y="535.29" font-family="Fira Sans" font-size="8.35" font-weight="600" fill="#23272D" textLength="85.83" lengthAdjust="spacing">Gastro-tract chemistry</text>
+<text x="256.13" y="535.29" font-family="Fira Sans" font-size="8.35" font-weight="600" fill="#23272D" textLength="83.28" lengthAdjust="spacing">Realistic probe values</text>
+<text x="409.61" y="535.29" font-family="Fira Sans" font-size="8.35" font-weight="600" fill="#23272D" textLength="89.75" lengthAdjust="spacing">Prescription + feedback</text>
+<text x="111.02" y="547.48" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="60.07" lengthAdjust="spacing">Built stop by stop,</text>
+<text x="261.95" y="547.48" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="71.67" lengthAdjust="spacing">Decades of published</text>
+<text x="420.62" y="547.48" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="67.73" lengthAdjust="spacing">3.5+ years, our team,</text>
+<text x="108.38" y="557.92" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="65.36" lengthAdjust="spacing">from first principles</text>
+<text x="273.57" y="557.92" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="48.42" lengthAdjust="spacing">academic data</text>
+<text x="433.89" y="557.92" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="41.19" lengthAdjust="spacing">B2C patients</text>
+<text x="260.96" y="629.31" font-family="Fira Sans" font-size="6.61" font-weight="600" fill="#A85530" textLength="72.86" lengthAdjust="spacing">THE GAP WE CLOSED</text>
+<text x="235.03" y="644.11" font-family="Crimson Text" font-size="11.75" font-weight="600" fill="#23272D" textLength="125.50" lengthAdjust="spacing">Where the real gut differs</text>
+<text x="237.13" y="656.30" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#454F5E" textLength="121.29" lengthAdjust="spacing">from chemistry and academic values</text>
+<text x="258.91" y="711.15" font-family="Fira Sans" font-size="6.61" font-weight="600" fill="#E0A98A" textLength="76.95" lengthAdjust="spacing">THE ORCASHO MODEL</text>
+<text x="206.02" y="727.70" font-family="Crimson Text" font-size="13.06" font-weight="600" fill="#FFFFFF" textLength="183.51" lengthAdjust="spacing">Tuned to how the real gut behaves</text>
+<text x="218.54" y="739.89" font-family="Fira Sans" font-size="7.31" font-weight="400" fill="#D6D9DE" textLength="158.47" lengthAdjust="spacing">and re-tuned with every patient and every cycle</text></svg><div class="t cap" style="left: 54pt; width: 487.5pt; top: 759.79pt;">Chemistry and published academic values are the starting point. Our own real-world data showed where the real gut departs from both, and we built that understanding into the model.</div></section>
+<section class="page flow" aria-label="Page 3">
+  <div class="hdr"><span class="l">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div>
+  <div class="label">Section 1, continued</div>
+  <h1>Why the gut comes first</h1>
+  <p class="lead">Digestion and absorption sit upstream of how a medicine is absorbed, how nutrients are assimilated, how blood markers behave and how hormones settle. If the upstream is unstable, nothing downstream can be managed reliably. Steady it first and the rest gets easier.</p>
+
+  <div class="ud">
+    <div class="panel up">
+      <div class="ph">UPSTREAM</div>
+      <div class="ps">What OSS steadies</div>
+      <div class="chip">Digestive environment</div>
+      <div class="chip">Absorption</div>
+      <div class="chip">Gut motility and transit</div>
+      <div class="chip">Mucosal integrity</div>
+    </div>
+    <svg width="62pt" height="40pt" viewBox="0 0 62 40">
+      <text x="31" y="15" text-anchor="middle" font-size="7.2" font-weight="600" fill="#2E6B5C">steadies</text>
+      <line x1="6" y1="23" x2="52" y2="23" stroke="#2E6B5C" stroke-width="1.2"></line>
+      <path d="M52 19.5 L58 23 L52 26.5 Z" fill="#2E6B5C"></path>
+    </svg>
+    <div class="panel down">
+      <div class="ph">DOWNSTREAM</div>
+      <div class="ps">What gets easier to manage</div>
+      <div class="chip">Medicine absorption, including the GLP-1</div>
+      <div class="chip">Blood markers</div>
+      <div class="chip">Hormonal balance</div>
+      <div class="chip">Food tolerance</div>
+    </div>
+  </div>
+
+  <h2>What a cycle absorbs without asking the patient to change</h2>
+  <p class="body">Life does not pause for a treatment plan, and neither does a GLP-1 titration. The diagram shows a typical 60 days: events land anywhere, and each 20-day check-in adjusts the supplement combination for whatever has happened since the last one.</p>
+
+  <svg width="487.5pt" height="150pt" viewBox="0 0 487.5 150" style="margin-top:10pt;display:block">
+    <rect x="0" y="0" width="487.5" height="150" fill="#F5F2EA"></rect>
+    <text x="12" y="16" font-size="6.4" font-weight="600" fill="#A85530" letter-spacing="0.9">LIFE HAPPENS ANYWHERE IN THE CYCLE</text>
+    <!-- axis: day0 x=24, day60 x=463 -->
+    <line x1="24" y1="82" x2="463" y2="82" stroke="#23272D" stroke-width="1.3"></line>
+    <line x1="24" y1="77" x2="24" y2="87" stroke="#23272D" stroke-width="1.3"></line>
+    <!-- events -->
+    <g font-size="7.4" font-weight="600" fill="#23272D" text-anchor="middle">
+      <rect x="30" y="26" width="76" height="20" fill="#fff" stroke="#A85530" stroke-width=".9"></rect>
+      <text x="68" y="39" fill="#A85530">GLP-1 dose step</text>
+      <line x1="68" y1="46" x2="68" y2="82" stroke="#A85530" stroke-width=".8"></line>
+      <circle cx="68" cy="82" r="2.6" fill="#A85530"></circle>
+
+      <rect x="112" y="26" width="62" height="20" fill="#fff" stroke="#D8D6D0" stroke-width=".9"></rect>
+      <text x="143" y="39">Trip away</text>
+      <line x1="143" y1="46" x2="143" y2="82" stroke="#6A6E75" stroke-width=".8"></line>
+      <circle cx="143" cy="82" r="2.6" fill="#6A6E75"></circle>
+
+      <rect x="214" y="26" width="76" height="20" fill="#fff" stroke="#D8D6D0" stroke-width=".9"></rect>
+      <text x="252" y="39">Festival meals</text>
+      <line x1="252" y1="46" x2="252" y2="82" stroke="#6A6E75" stroke-width=".8"></line>
+      <circle cx="252" cy="82" r="2.6" fill="#6A6E75"></circle>
+
+      <rect x="304" y="26" width="76" height="20" fill="#fff" stroke="#A85530" stroke-width=".9"></rect>
+      <text x="342" y="39" fill="#A85530">Next dose step</text>
+      <line x1="342" y1="46" x2="342" y2="82" stroke="#A85530" stroke-width=".8"></line>
+      <circle cx="342" cy="82" r="2.6" fill="#A85530"></circle>
+
+      <rect x="380" y="52" width="72" height="18" fill="#fff" stroke="#D8D6D0" stroke-width=".9"></rect>
+      <text x="416" y="64">Hormonal change</text>
+      <line x1="398" y1="70" x2="398" y2="82" stroke="#6A6E75" stroke-width=".8"></line>
+      <circle cx="398" cy="82" r="2.6" fill="#6A6E75"></circle>
+    </g>
+    <!-- day labels -->
+    <g font-size="6.6" fill="#6A6E75">
+      <text x="24" y="98" text-anchor="middle">Day 0</text>
+      <text x="170.3" y="98" text-anchor="start" dx="8">Day 20</text>
+      <text x="316.7" y="98" text-anchor="start" dx="8">Day 40</text>
+      <text x="463" y="98" text-anchor="end" dx="-8">Day 60</text>
+    </g>
+    <!-- check-ins -->
+    <g>
+      <circle cx="170.3" cy="82" r="5.5" fill="#2E6B5C"></circle>
+      <line x1="170.3" y1="88" x2="170.3" y2="114" stroke="#2E6B5C" stroke-width="1"></line>
+      <path d="M167 111 L170.3 117 L173.6 111 Z" fill="#2E6B5C"></path>
+      <rect x="125" y="118" width="90.6" height="20" fill="#2E6B5C"></rect>
+      <text x="170.3" y="131" text-anchor="middle" font-size="7.2" font-weight="600" fill="#fff">Check-in, re-adjust</text>
+
+      <circle cx="316.7" cy="82" r="5.5" fill="#2E6B5C"></circle>
+      <line x1="316.7" y1="88" x2="316.7" y2="114" stroke="#2E6B5C" stroke-width="1"></line>
+      <path d="M313.4 111 L316.7 117 L320 111 Z" fill="#2E6B5C"></path>
+      <rect x="271.4" y="118" width="90.6" height="20" fill="#2E6B5C"></rect>
+      <text x="316.7" y="131" text-anchor="middle" font-size="7.2" font-weight="600" fill="#fff">Check-in, re-adjust</text>
+
+      <circle cx="463" cy="82" r="5.5" fill="#2E6B5C"></circle>
+      <line x1="463" y1="88" x2="463" y2="114" stroke="#2E6B5C" stroke-width="1"></line>
+      <path d="M459.7 111 L463 117 L466.3 111 Z" fill="#2E6B5C"></path>
+      <rect x="384.4" y="118" width="90.6" height="20" fill="#2E6B5C"></rect>
+      <text x="429.7" y="131" text-anchor="middle" font-size="7.2" font-weight="600" fill="#fff">Check-in, re-adjust</text>
+    </g>
+  </svg>
+  <div class="caption">Dose steps on the GLP-1 are marked in terracotta. USC decides each dose step; the next check-in re-reads the gut and adjusts the combination around it.</div>
+
+  <div class="callout cream" style="margin-top:16pt">
+    <i>"I'm not excited because I feel better. I'm excited because I feel the same way two days in a row for the first time in three years."</i>
+    <div class="caption" style="margin-top:4pt">A patient, after the third cycle</div>
+  </div>
+  <div class="ftr">3</div>
+</section>
+<section class="page flow" aria-label="Page 4">
+  <div class="hdr"><span class="l">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div>
+  <div class="label">Section 1, continued</div>
+  <h1>How every prescription is made</h1>
+  <p class="lead">Before the first prescription, the simulator already has the history of all patients. From then on that history stays in place, and each prescription is predicted against it together with this patient's own past.</p>
+
+  <div class="sub" style="margin-top:20pt">Before the first prescription</div>
+  <svg width="487.5pt" height="62pt" viewBox="0 0 487.5 62" style="display:block">
+    <rect x="0" y="0" width="140" height="62" fill="#F5F2EA"></rect>
+    <text x="70" y="25" text-anchor="middle" font-size="8.4" font-weight="600" fill="#23272D">History of all patients</text>
+    <text x="70" y="37" text-anchor="middle" font-size="6.9" fill="#454F5E">prescriptions, feedback,</text>
+    <text x="70" y="46" text-anchor="middle" font-size="6.9" fill="#454F5E">language read</text>
+    <line x1="146" y1="31" x2="168" y2="31" stroke="#2E6B5C" stroke-width="1.2"></line><path d="M167 27.5 L173 31 L167 34.5Z" fill="#2E6B5C"></path>
+    <rect x="178" y="0" width="150" height="62" fill="#23272D"></rect>
+    <text x="253" y="28" text-anchor="middle" font-size="8.8" font-weight="600" fill="#fff">Simulator</text>
+    <text x="253" y="41" text-anchor="middle" font-size="6.9" fill="#D6D9DE">runs on history only, predicts</text>
+    <line x1="334" y1="31" x2="356" y2="31" stroke="#2E6B5C" stroke-width="1.2"></line><path d="M355 27.5 L361 31 L355 34.5Z" fill="#2E6B5C"></path>
+    <rect x="366" y="0" width="121.5" height="62" fill="#2E6B5C"></rect>
+    <text x="426.75" y="28" text-anchor="middle" font-size="8.8" font-weight="600" fill="#fff">Prescription 1</text>
+    <text x="426.75" y="41" text-anchor="middle" font-size="6.9" fill="#E3EDE8">the predicted combination</text>
+  </svg>
+
+  <div class="sub" style="margin-top:22pt">Every prescription after that</div>
+  <svg width="487.5pt" height="132pt" viewBox="0 0 487.5 132" style="display:block">
+    <rect x="0" y="0" width="134" height="46" fill="#F5F2EA"></rect>
+    <text x="67" y="20" text-anchor="middle" font-size="8.4" font-weight="600" fill="#23272D">History of all patients</text>
+    <text x="67" y="32" text-anchor="middle" font-size="6.9" fill="#454F5E">kept behind, always there</text>
+    <rect x="0" y="54" width="134" height="52" fill="#E3EDE8"></rect>
+    <text x="67" y="72" text-anchor="middle" font-size="8.4" font-weight="600" fill="#23272D">This patient's own past</text>
+    <text x="67" y="84" text-anchor="middle" font-size="6.9" fill="#454F5E">earlier prescriptions, feedback,</text>
+    <text x="67" y="93" text-anchor="middle" font-size="6.9" fill="#454F5E">GLP-1 and other doses, details</text>
+    <line x1="138" y1="23" x2="150" y2="44" stroke="#2E6B5C" stroke-width="1.1"></line><path d="M147.4 44.9 L153 50 L152.3 42.3Z" fill="#2E6B5C"></path>
+    <line x1="138" y1="80" x2="150" y2="62" stroke="#2E6B5C" stroke-width="1.1"></line><path d="M147.4 61.1 L153 56 L152.3 63.7Z" fill="#2E6B5C"></path>
+    <rect x="157" y="0" width="122" height="106" fill="#23272D"></rect>
+    <text x="218" y="44" text-anchor="middle" font-size="8.8" font-weight="600" fill="#fff">Simulator</text>
+    <text x="218" y="57" text-anchor="middle" font-size="6.9" fill="#D6D9DE">runs on history and this</text>
+    <text x="218" y="66" text-anchor="middle" font-size="6.9" fill="#D6D9DE">patient's past, predicts</text>
+    <line x1="283" y1="53" x2="292" y2="53" stroke="#2E6B5C" stroke-width="1.2"></line><path d="M291 49.5 L297 53 L291 56.5Z" fill="#2E6B5C"></path>
+    <rect x="300" y="0" width="88" height="106" fill="#2E6B5C"></rect>
+    <text x="344" y="44" text-anchor="middle" font-size="8.8" font-weight="600" fill="#fff">Prescription n</text>
+    <text x="344" y="57" text-anchor="middle" font-size="6.9" fill="#E3EDE8">the predicted</text>
+    <text x="344" y="66" text-anchor="middle" font-size="6.9" fill="#E3EDE8">combination</text>
+    <line x1="392" y1="53" x2="401" y2="53" stroke="#2E6B5C" stroke-width="1.2"></line><path d="M400 49.5 L406 53 L400 56.5Z" fill="#2E6B5C"></path>
+    <rect x="409.5" y="0.5" width="77.5" height="105" fill="#fff" stroke="#2E6B5C" stroke-width="1"></rect>
+    <text x="448.25" y="48" text-anchor="middle" font-size="8.8" font-weight="600" fill="#23272D">Real feedback</text>
+    <text x="448.25" y="61" text-anchor="middle" font-size="6.9" fill="#454F5E">scores, own words</text>
+    <text x="448.25" y="70" text-anchor="middle" font-size="6.9" fill="#454F5E">every 20 days</text>
+    <!-- feedback loop -->
+    <path d="M448.25 106 V120 H67 V112" fill="none" stroke="#2E6B5C" stroke-width="1" stroke-dasharray="3 2"></path>
+    <path d="M63.5 113 L67 107 L70.5 113Z" fill="#2E6B5C"></path>
+    <rect x="160" y="114" width="196" height="12" fill="#fff"></rect>
+    <text x="258" y="123" text-anchor="middle" font-size="7" font-style="italic" fill="#2E6B5C">Feedback joins this patient's past for the next prescription</text>
+  </svg>
+
+  <div class="callout" style="margin-top:18pt"><b>The simulator predicts. An OSS clinician decides.</b> A clinician reviews and signs every prescription before the patient receives it, and the patient's own reply, in scores and in their own words, starts the next one.</div>
+
+  <h2>What this means for a GLP-1 patient</h2>
+  <p class="body">The GLP-1 and every dose step on it sit in this patient's own past, alongside every other medicine on the list. So each prescription is predicted with the drug already in the picture, and the Host's diet and movement plan can be run through the same simulator before it reaches the patient. Every dose decision on the medication stays with USC.</p>
+
+  <div class="callout cream" style="margin-top:16pt"><b>What stays inside.</b> The simulator, the compound library, the scoring and the patient history remain entirely within OSS. This page shows the process, not the method. The Host receives a short status note and the simulation guidance, and the patient receives the prescription.</div>
+  <div class="ftr">4</div>
+</section>
+<section class="page abs" aria-label="Page 5"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">5</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">Section 2</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">What the Host works with, and what OSS adds</h1><div class="bx rule" style="left:54pt;top:165.0pt;width:487.50pt;height:0.70pt;"></div><p class="t lead" style="left: 54pt; width: 487.5pt; top: 174.43pt;">Every Host discipline does skilled work with the tools its field provides. None of those tools shows what is happening chemically inside the gut. OSS runs that analysis and guides the Host with the result.</p><div class="p5f" style="top:216pt"><div class="fh"><div style="background:#23272D">Role in the Host</div><div></div><div style="background:#454F5E">How they work today (references on page 10)</div><div></div><div style="background:#A85530">What OSS tells them</div></div><div class="fr"><div class="frole"><span class="fn">1</span>Dietitian and nutritionist</div><svg class="ar" viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="9" y2="5" stroke="#454F5E" stroke-width="1.4"></line><path d="M8 1.5 L13.5 5 L8 8.5Z" fill="#454F5E"></path></svg><div class="ftoday">Work from consensus guidance and food composition data: protein of about 1.2 to 1.5 g/kg a day, four to five smaller meals, less fat and fewer trigger foods, steady fibre and fluids. Adjust from food diaries and the symptoms a patient reports after the fact.<sup>[1, 2, 4, 5]</sup></div><div class="fx"><svg class="ar" viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="9" y2="5" stroke="#A85530" stroke-width="1.4"></line><path d="M8 1.5 L13.5 5 L8 8.5Z" fill="#A85530"></path></svg><span>OSS</span></div><div class="foss">OSS runs the meal plan through the gut before it is served and informs the team how each food, portion and meal time is likely to shift the gastro-tract fluids at each stop, and how much of the protein is likely to be used. The plan is adjusted before the patient has a bad week, not after.</div></div><div class="fr"><div class="frole"><span class="fn">2</span>Physiotherapist</div><svg class="ar" viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="9" y2="5" stroke="#454F5E" stroke-width="1.4"></line><path d="M8 1.5 L13.5 5 L8 8.5Z" fill="#454F5E"></path></svg><div class="ftoday">Programme resistance training (two to three sessions a week) and track strength and function between visits. Protein targets sit outside the physiotherapist's scope, so muscle protection depends on what the diet and the gut actually deliver.<sup>[4, 6]</sup></div><div class="fx"><svg class="ar" viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="9" y2="5" stroke="#A85530" stroke-width="1.4"></line><path d="M8 1.5 L13.5 5 L8 8.5Z" fill="#A85530"></path></svg><span>OSS</span></div><div class="foss">OSS informs the team of the absorption conditions behind the protein that training depends on, so training effort and gut state are planned together and training is not working against a gut that cannot supply it.</div></div><div class="fr"><div class="frole"><span class="fn">3</span>Obesity manager</div><svg class="ar" viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="9" y2="5" stroke="#454F5E" stroke-width="1.4"></line><path d="M8 1.5 L13.5 5 L8 8.5Z" fill="#454F5E"></path></svg><div class="ftoday">Track weight and body composition scans (such as DXA), manage nausea, reflux and constipation through food changes and over-the-counter remedies, and work around each dose step as it arrives.<sup>[2, 5, 7, 8]</sup></div><div class="fx"><svg class="ar" viewBox="0 0 14 10" aria-hidden="true"><line x1="0" y1="5" x2="9" y2="5" stroke="#A85530" stroke-width="1.4"></line><path d="M8 1.5 L13.5 5 L8 8.5Z" fill="#A85530"></path></svg><span>OSS</span></div><div class="foss">OSS runs the GLP-1, and every other medicine on the list, through the gut stop by stop and informs the team of the likely symptoms around a dose step. Every dose decision on the medication stays with USC.</div></div><h2 class="fh2">Why the gap matters</h2><div class="ftiles"><div class="ftile"><div class="fbig">43%</div><div class="fdesc">of adults on GLP-1 receptor agonists met the minimum protein target of 1.2 g/kg a day in one cross-sectional study.<sup>[3]</sup></div></div><div class="ftile"><div class="fbig">~25%</div><div class="fdesc">of the weight lost on tirzepatide in the SURMOUNT-1 DXA substudy was lean mass. Other estimates run higher.<sup>[7]</sup></div></div><div class="ftile"><div class="fbig">43.9%</div><div class="fdesc">of people on semaglutide 2.4 mg reported nausea, against 16.1% on placebo (pooled STEP 1 to 3 analysis).<sup>[8]</sup></div></div></div><div class="fcall">Today the Host's best tools are guidelines, diaries, symptoms and body scans. They show what already happened. OSS runs the simulation and informs the Host of what is likely to happen next, so the plan can change first. All sources are listed on page 10 so the Host can check them directly.</div></div></section>
+<section class="page abs" aria-label="Page 6"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">6</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">Section 3</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">Simulate first, then give</h1><div class="bx rule" style="left:54pt;top:133.5pt;width:487.50pt;height:0.70pt;"></div><p class="t lead" style="left: 54pt; width: 487.5pt; top: 142.93pt;">Any drug, any food, any supplement can be run through the gut in advance. OSS runs it and informs the Host of the result before the patient takes anything.</p><div class="bx card" style="left:54.4pt;top:190.9pt;width:116.2pt;height:105pt"><div class="cl">1. Propose</div><div class="ct">The Host or doctor puts forward a plan</div><div class="cd">A meal plan, a single food, a medicine list, a supplement, a change in timing.</div></div><div class="bx card" style="left:177.4pt;top:190.9pt;width:117.0pt;height:105pt"><div class="cl">2. Describe</div><div class="ct">One chemical language</div><div class="cd">OSS writes every item, whether drug, food or compound, in the same chemical terms.</div></div><div class="bx card hl" style="left:300.7pt;top:190.9pt;width:117.0pt;height:105pt"><div class="cl">3. Simulate</div><div class="ct">Stop by stop through the gut</div><div class="cd">OSS runs it through the four stops of the gastro tract on a model trained against the real world.</div></div><div class="bx card" style="left:424.1pt;top:190.9pt;width:117.0pt;height:105pt"><div class="cl">4. Inform</div><div class="ct">OSS guides the Host</div><div class="cd">The Host adjusts the plan. USC keeps every dose decision on the medication.</div></div><div class="bx " style="left:54pt;top:308.2pt;width:487.50pt;height:35.30pt;background:#E3EDE8"></div><div class="bx " style="left:54pt;top:308.2pt;width:3.00pt;height:35.30pt;background:#2E6B5C"></div><div class="t lead" style="left: 68.8pt; width: 459pt; top: 316.13pt;">OSS runs the gut simulation and informs the Host of the answer, before the plan reaches the patient.</div><h2 class="t h2" style="left: 54pt; width: 487.5pt; top: 363pt;">What only OSS adds to a Host programme</h2><div class="bx card2" style="left:54pt;top:390pt;width:156.7pt;height:90pt"><div class="ct2">The gut as a chemical system</div><div class="cd2">Read stop by stop, not only as symptoms. Any food, drug or supplement is described in the same language and simulated before it is given.</div></div><div class="bx card2" style="left:219pt;top:390pt;width:157.5pt;height:90pt"><div class="ct2">Trained in the real world</div><div class="cd2">Chemistry and academic probe values, checked against our own real-world prescription and feedback data.</div></div><div class="bx card2" style="left:384pt;top:390pt;width:157.5pt;height:90pt"><div class="ct2">Learning across patients</div><div class="cd2">Every enrolled patient adds to a record others cannot copy, so the first protocol for each new patient is better than the last.</div></div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 490.64pt;">Section 4</div><h2 class="t h20" style="left: 54pt; width: 487.5pt; top: 503.5pt;">Proof: one patient out of many</h2><div class="bx rule" style="left:54pt;top:530.2pt;width:487.50pt;height:0.80pt;"></div><p class="t p115" style="left: 54pt; width: 487.5pt; top: 537.18pt;"><b>One patient example, taken out of many, and how we managed it.</b> <i>Unrestricted meals throughout: no dietary restriction was given. Before the supplement combinations, the plate decided how settled the gut was. After them, every meal gave nearly the same result.</i></p><div class="bx " style="left:54pt;top:594.7pt;width:487.50pt;height:76.50pt;background:#F5E8E1"></div><div class="bx " style="left:54pt;top:594.7pt;width:3.00pt;height:76.50pt;background:#A85530"></div><div class="t p" style="left: 68.8pt; width: 462pt; top: 601.16pt;"><b>Where he started.</b> 13 years on a PPI and an antacid every morning. Before that, severe reflux and H. pylori. He is also on cholesterol and diabetes medicines. That was the starting point. He ate unrestricted meals and was given no dietary restriction. We adjusted his supplement combinations over time from his own feedback, and he is still with us, 404 days on.</div><div class="bx ol" style="left:54.4pt;top:679.1pt;width:156.00pt;height:65.30pt;"></div><div class="t big" style="left: 63.6pt; width: 140pt; color: rgb(168, 85, 48); top: 686pt;">0.10 to 0.44</div><div class="t f79" style="left: 63.6pt; width: 140pt; top: 713.93pt;">Gut score swing from meal to meal on food alone</div><div class="bx ol" style="left:219.4pt;top:679.1pt;width:156.70pt;height:65.30pt;"></div><div class="t big" style="left: 228.6pt; width: 140pt; color: rgb(46, 107, 92); top: 686pt;">0.22 to 0.24</div><div class="t f79" style="left: 228.6pt; width: 140pt; top: 713.93pt;">The same meals with the supplement combinations</div><div class="bx ol" style="left:384.4pt;top:679.1pt;width:156.70pt;height:65.30pt;"></div><div class="t big" style="left: 393.6pt; width: 140pt; color: rgb(46, 107, 92); top: 686pt;">0.231 vs 0.233</div><div class="t f79" style="left: 393.6pt; width: 140pt; top: 713.93pt;">Restaurant meals against home meals</div></section>
+<section class="page abs" aria-label="Page 7"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">7</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">Result 1</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">Every meal, one result</h1><div class="bx rule" style="left:54pt;top:133.5pt;width:487.50pt;height:0.70pt;"></div><p class="t lead" style="left: 54pt; width: 487.5pt; top: 142.93pt;">Score for how settled the gut is (0 to 1). Higher is better. Some figures are masked.</p><svg class="dg" style="left:54.4pt;top:172.1pt;width:486.7pt;height:204pt" viewBox="54.4 172.1 486.7 204" aria-hidden="true"><rect x="54.4" y="172.1" width="486.70" height="204.00" rx="0" fill="#fff" stroke="#D8D6D0" stroke-width="0.75"></rect><line x1="170.6" y1="196.4" x2="450.5" y2="196.4" stroke="#E4E2DC" stroke-width="0.8" stroke-dasharray="2.4 2.4"></line><line x1="170.6" y1="230.20000000000002" x2="450.5" y2="230.20000000000002" stroke="#E4E2DC" stroke-width="0.8" stroke-dasharray="2.4 2.4"></line><line x1="170.6" y1="263.9" x2="450.5" y2="263.9" stroke="#E4E2DC" stroke-width="0.8" stroke-dasharray="2.4 2.4"></line><line x1="170.6" y1="297.7" x2="450.5" y2="297.7" stroke="#E4E2DC" stroke-width="0.8" stroke-dasharray="2.4 2.4"></line><path d="M180.9 331.5 V215.3 Q180.9 213.3 182.9 213.3 H202.8 Q204.8 213.3 204.8 215.3 V331.5Z" fill="#A85530"></path><path d="M206.3 331.5 V252.4 Q206.3 250.4 208.3 250.4 H228.20000000000002 Q230.20000000000002 250.4 230.20000000000002 252.4 V331.5Z" fill="#2E6B5C"></path><path d="M250.9 331.5 V252.4 Q250.9 250.4 252.9 250.4 H272.8 Q274.8 250.4 274.8 252.4 V331.5Z" fill="#A85530"></path><path d="M276.3 331.5 V255.8 Q276.3 253.8 278.3 253.8 H298.2 Q300.2 253.8 300.2 255.8 V331.5Z" fill="#2E6B5C"></path><path d="M320.8 331.5 V276.1 Q320.8 274.1 322.8 274.1 H342.7 Q344.7 274.1 344.7 276.1 V331.5Z" fill="#A85530"></path><path d="M346.3 331.5 V255.8 Q346.3 253.8 348.3 253.8 H368.2 Q370.2 253.8 370.2 255.8 V331.5Z" fill="#2E6B5C"></path><path d="M390.8 331.5 V265.9 Q390.8 263.9 392.8 263.9 H412.7 Q414.7 263.9 414.7 265.9 V331.5Z" fill="#A85530"></path><path d="M416.3 331.5 V255.8 Q416.3 253.8 418.3 253.8 H438.2 Q440.2 253.8 440.2 255.8 V331.5Z" fill="#2E6B5C"></path><line x1="170.6" y1="331.5" x2="450.5" y2="331.5" stroke="#BBBBBB" stroke-width="0.75"></line><rect x="186.5" y="352.2" width="7.1" height="7.2" rx="1" fill="#A85530"></rect><rect x="258" y="352.2" width="7.2" height="7.2" rx="1" fill="#2E6B5C"></rect><text x="158.06" y="198.74" font-family="Fira Sans" font-size="5.96" font-weight="400" fill="#6A6E75" textLength="7.73" lengthAdjust="spacing">0.4</text>
+<text x="186.11" y="209.27" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.41" lengthAdjust="spacing">0.35</text>
+<text x="158.00" y="232.52" font-family="Fira Sans" font-size="5.96" font-weight="400" fill="#6A6E75" textLength="7.78" lengthAdjust="spacing">0.3</text>
+<text x="211.61" y="246.45" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.30" lengthAdjust="spacing">0.24</text>
+<text x="256.14" y="246.45" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.30" lengthAdjust="spacing">0.24</text>
+<text x="281.66" y="249.82" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.16" lengthAdjust="spacing">0.23</text>
+<text x="351.63" y="249.82" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.16" lengthAdjust="spacing">0.23</text>
+<text x="421.60" y="249.82" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.16" lengthAdjust="spacing">0.23</text>
+<text x="395.90" y="259.96" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="13.66" lengthAdjust="spacing">0.20</text>
+<text x="158.08" y="266.32" font-family="Fira Sans" font-size="5.96" font-weight="400" fill="#6A6E75" textLength="7.70" lengthAdjust="spacing">0.2</text>
+<text x="326.91" y="270.09" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="11.70" lengthAdjust="spacing">0.17</text>
+<text x="159.04" y="300.12" font-family="Fira Sans" font-size="5.96" font-weight="400" fill="#6A6E75" textLength="6.74" lengthAdjust="spacing">0.1</text>
+<text x="188.03" y="343.45" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="35.02" lengthAdjust="spacing">Spicy meal</text>
+<text x="258.69" y="343.45" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="33.66" lengthAdjust="spacing">Fatty meal</text>
+<text x="330.21" y="343.45" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="30.58" lengthAdjust="spacing">Feast day</text>
+<text x="397.62" y="343.45" font-family="Fira Sans" font-size="7.15" font-weight="600" fill="#23272D" textLength="35.65" lengthAdjust="spacing">Restaurant</text>
+<text x="197.60" y="358.56" font-family="Fira Sans" font-size="6.67" font-weight="400" fill="#454F5E" textLength="33.50" lengthAdjust="spacing">Food alone</text>
+<text x="269.15" y="358.56" font-family="Fira Sans" font-size="6.67" font-weight="400" fill="#454F5E" textLength="106.33" lengthAdjust="spacing">With the supplement combinations</text></svg><div class="bx " style="left:54pt;top:384.7pt;width:487.50pt;height:48.80pt;background:#F5F2EA"></div><div class="bx " style="left:54pt;top:384.7pt;width:3.00pt;height:48.80pt;background:#2E6B5C"></div><div class="t p" style="left: 68.8pt; width: 459pt; top: 393.36pt;"><b>A swing of 0.34 shrinks to 0.02.</b> On food alone the meal moved the score from 0.10 to 0.44 across meals. With the supplement combinations it stayed between 0.22 and 0.24.</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 456.14pt;">The proof</div><h2 class="t h2" style="left: 54pt; width: 487.5pt; top: 471.8pt;">The supplement combinations, not the food</h2><p class="t p104" style="left: 54pt; width: 487.5pt; top: 496.69pt;">Two views of the same patient: what the gut actually meets (the supplement combinations plus the meal), and what the meal would do on its own.</p><div class="bx " style="left:54pt;top:534pt;width:240.00pt;height:44.20pt;background:#F5F2EA;border-top:1.5pt solid #2E6B5C"></div><div class="bx " style="left:301.5pt;top:534pt;width:240.00pt;height:44.20pt;background:#F5F2EA;border-top:1.5pt solid #A85530"></div><div class="t ct2" style="left: 62.8pt; width: 220pt; top: 544.13pt;">Combinations + meal</div><div class="t cd2a" style="left: 62.8pt; width: 220pt; top: 559.33pt;">What the gut actually meets.</div><div class="t ct2" style="left: 310.3pt; width: 220pt; top: 544.13pt;">Meal alone</div><div class="t cd2a" style="left: 310.3pt; width: 220pt; top: 559.33pt;">What food would do by itself.</div><div class="t f74 b" style="left: 54pt; width: 487.5pt; top: 587.32pt;">How closely each one points the same way as the dose the gut actually meets (1.00 = identical)</div><svg class="dg" style="left:54pt;top:598pt;width:487.5pt;height:52pt" viewBox="54 598 487.5 52" aria-hidden="true"><rect x="219.7" y="603" width="321.8" height="20.2" fill="#23272D"></rect><rect x="219.7" y="628.5" width="321.8" height="19.5" fill="#F5F2EA"></rect><rect x="219.7" y="628.5" width="250.5" height="19.5" fill="#A85530"></rect><text x="53.85" y="615.00" font-family="Fira Sans" font-size="8.20" font-weight="600" fill="#23272D" textLength="78.02" lengthAdjust="spacing">Combinations + meal</text>
+<text x="515.89" y="616.50" font-family="Crimson Text" font-size="12.00" font-weight="600" fill="#FFFFFF" textLength="18.53" lengthAdjust="spacing">1.00</text>
+<text x="53.85" y="640.50" font-family="Fira Sans" font-size="8.20" font-weight="600" fill="#23272D" textLength="40.50" lengthAdjust="spacing">Meal alone</text>
+<text x="443.62" y="641.25" font-family="Crimson Text" font-size="12.00" font-weight="600" fill="#FFFFFF" textLength="19.99" lengthAdjust="spacing">0.78</text></svg><div class="bx " style="left:54pt;top:660pt;width:487.50pt;height:33.70pt;background:#F5F2EA"></div><div class="bx " style="left:54pt;top:660pt;width:3.00pt;height:33.70pt;background:#2E6B5C"></div><div class="t p" style="left: 68.8pt; width: 459pt; top: 668.66pt;">The supplement combinations decide what the gut experiences. The meal barely does.</div></section>
+<section class="page abs" aria-label="Page 8"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">8</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">Result 2</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">And the antacid and PPI came down</h1><div class="bx rule" style="left:54pt;top:133.5pt;width:487.50pt;height:0.70pt;"></div><p class="t lead" style="left: 54pt; width: 487.5pt; top: 142.93pt;">As gut protection rose on the supplement combinations, antacid use fell and he reduced his PPI step by step, based on the positive effects he was seeing.</p><svg class="dg" style="left:54.4pt;top:190.9pt;width:486.7pt;height:229.5pt" viewBox="54.4 190.9 486.7 229.5" aria-hidden="true"><rect x="54.4" y="190.9" width="486.70" height="229.50" rx="0" fill="#fff" stroke="#D8D6D0" stroke-width="0.75"></rect><polygon points="73.5,317.4 73.5,302.7 78.3,279.4 89.5,274.5 110.9,270.0 127.9,268.6 199.6,275.4 233.6,273.6 294.6,255.7 318.3,251.3 325.8,248.5 379.4,248.5 393.2,247.7 414.2,245.0 447.6,243.2 481.1,230.7 505.6,216.9 522.1,216.9 522.1,317.4 73.5,317.4" fill="#E3EDE8"></polygon><line x1="73.5" y1="317.4" x2="526.8" y2="317.4" stroke="#BBBBBB" stroke-width="0.75"></line><polyline points="73.5,302.7 78.3,279.4 89.5,274.5 110.9,270.0 127.9,268.6 199.6,275.4 233.6,273.6 294.6,255.7 318.3,251.3 325.8,248.5 379.4,248.5 393.2,247.7 414.2,245.0 447.6,243.2 481.1,230.7 505.6,216.9 522.1,216.9" fill="none" stroke="#2E6B5C" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"></polyline><line x1="110.9" y1="270" x2="110.9" y2="342.7" stroke="#A85530" stroke-width="1.2"></line><circle cx="110.9" cy="270" r="2.6" fill="#A85530"></circle><circle cx="110.9" cy="317.4" r="2.6" fill="#A85530"></circle><line x1="233.6" y1="273.6" x2="233.6" y2="342.7" stroke="#A85530" stroke-width="1.2"></line><circle cx="233.6" cy="273.6" r="2.6" fill="#A85530"></circle><circle cx="233.6" cy="317.4" r="2.6" fill="#A85530"></circle><line x1="294.6" y1="255.7" x2="294.6" y2="380.1" stroke="#A85530" stroke-width="0.75"></line><circle cx="294.6" cy="255.7" r="2.6" fill="#A85530"></circle><circle cx="294.6" cy="317.4" r="2.6" fill="#A85530"></circle><line x1="318.3" y1="251.3" x2="318.3" y2="380.1" stroke="#A85530" stroke-width="1.2"></line><circle cx="318.3" cy="251.3" r="2.6" fill="#A85530"></circle><circle cx="318.3" cy="317.4" r="2.6" fill="#A85530"></circle><line x1="393.2" y1="247.7" x2="393.2" y2="342.7" stroke="#A85530" stroke-width="1.2"></line><circle cx="393.2" cy="247.7" r="2.6" fill="#A85530"></circle><circle cx="393.2" cy="317.4" r="2.6" fill="#A85530"></circle><rect x="76.2" y="297.1" width="31.7" height="13" rx="6.5" fill="#23272D"></rect><rect x="490.3" y="194.4" width="31.8" height="13.1" rx="6.5" fill="#23272D"></rect><text x="495.58" y="203.77" font-family="Fira Sans" font-size="6.08" font-weight="400" fill="#BBBBBB" textLength="21.27" lengthAdjust="spacing">masked</text>
+<text x="73.45" y="204.33" font-family="Fira Sans" font-size="7.48" font-weight="600" fill="#2E6B5C" textLength="187.24" lengthAdjust="spacing">Gut protection (higher = more cushion). Values masked.</text>
+<text x="81.41" y="306.40" font-family="Fira Sans" font-size="6.08" font-weight="400" fill="#BBBBBB" textLength="21.27" lengthAdjust="spacing">masked</text>
+<text x="60.50" y="328.65" font-family="Fira Sans" font-size="7.00" font-weight="400" fill="#6A6E75" textLength="26.82" lengthAdjust="spacing">Oct 2025</text>
+<text x="193.93" y="328.65" font-family="Fira Sans" font-size="7.00" font-weight="400" fill="#6A6E75" textLength="27.49" lengthAdjust="spacing">Feb 2026</text>
+<text x="331.75" y="328.65" font-family="Fira Sans" font-size="7.00" font-weight="400" fill="#6A6E75" textLength="26.64" lengthAdjust="spacing">Jun 2026</text>
+<text x="467.55" y="328.65" font-family="Fira Sans" font-size="7.00" font-weight="400" fill="#6A6E75" textLength="27.04" lengthAdjust="spacing">Oct 2026</text>
+<text x="70.77" y="352.02" font-family="Fira Sans" font-size="7.84" font-weight="600" fill="#A85530" textLength="80.33" lengthAdjust="spacing">Antacid every morning</text>
+<text x="189.28" y="352.02" font-family="Fira Sans" font-size="7.84" font-weight="600" fill="#A85530" textLength="88.57" lengthAdjust="spacing">Antacid down to rare use</text>
+<text x="360.69" y="352.02" font-family="Fira Sans" font-size="7.84" font-weight="600" fill="#A85530" textLength="65.05" lengthAdjust="spacing">5 mg trial, nausea,</text>
+<text x="92.60" y="362.30" font-family="Fira Sans" font-size="7.10" font-weight="400" fill="#6A6E75" textLength="36.66" lengthAdjust="spacing">for 13 years</text>
+<text x="358.17" y="362.30" font-family="Fira Sans" font-size="7.10" font-weight="400" fill="#6A6E75" textLength="70.10" lengthAdjust="spacing">back to 10 mg, settled</text>
+<text x="255.93" y="389.40" font-family="Fira Sans" font-size="7.84" font-weight="600" fill="#A85530" textLength="34.93" lengthAdjust="spacing">PPI 20 mg</text>
+<text x="321.99" y="389.40" font-family="Fira Sans" font-size="7.84" font-weight="600" fill="#A85530" textLength="56.89" lengthAdjust="spacing">PPI cut to 10 mg</text>
+<text x="251.38" y="399.69" font-family="Fira Sans" font-size="7.10" font-weight="400" fill="#6A6E75" textLength="39.49" lengthAdjust="spacing">almost daily</text></svg><div class="t cap" style="left: 54pt; width: 487.5pt; top: 424.59pt;">One patient. Protocol details withheld. Some figures masked.</div><div class="bx " style="left:54pt;top:445.5pt;width:487.50pt;height:99.70pt;background:#23272D"></div><div class="t lbl2" style="left: 69.8pt; width: 460pt; top: 457.76pt;">Because of the supplement combinations</div><h2 class="t h19" style="left: 69.8pt; width: 460pt; top: 470.3pt;">Whatever he ate, the result held.</h2><p class="t f86 inv" style="left: 69.8pt; width: 457pt; top: 495.52pt;">With the combinations adjusted over time, his gut stayed steady whatever the meal was: spicy, fatty, a feast day or a restaurant. Gut protection climbed, the antacid and PPI came down, and he keeps the restaurants, festivals and spicy food.</p><h2 class="t h2" style="left: 54pt; width: 487.5pt; top: 564.8pt;">What this means for GLP-1 patients</h2><p class="t p104" style="left: 54pt; width: 487.5pt; top: 589.69pt;">A GLP-1 changes how the stomach empties, and the gut has to cope with every dose step and every meal. The same loop applies. OSS reads the gut state, keeps it steady whatever the plate holds, and informs the Host so the diet and movement plan can be built with the gut already accounted for.</p><div class="bx card3" style="left:54.4pt;top:642.4pt;width:156.0pt;height:63.7pt"><div class="ct3">Before</div><div class="cd3">The plate decides how settled the gut is, and symptoms are managed after they appear.</div></div><div class="bx card3 hl" style="left:219.4pt;top:642.4pt;width:156.7pt;height:63.7pt"><div class="ct3">With OSS</div><div class="cd3">The gut state is held steady, so meals stop deciding the result.</div></div><div class="bx card3" style="left:384.4pt;top:642.4pt;width:156.7pt;height:63.7pt"><div class="ct3">For GLP-1 patients</div><div class="cd3">The same steadiness through each dose step, with the Host's plan and USC's dose decisions untouched.</div></div></section>
+<section class="page flow" aria-label="Page 9">
+  <div class="hdr"><span class="l">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div>
+  <div class="label">Regulatory position</div>
+  <h1>Where the FDA rules come in</h1>
+  <p class="lead">Because Orcasho only designs the combination and never touches the product, manufacturer-side obligations stay with the brands that make the supplements.</p>
+
+  <svg width="487.5pt" height="98pt" viewBox="0 0 487.5 98" style="display:block;margin-top:14pt">
+    <rect x="8" y="0.5" width="96" height="22" fill="#F5E8E1" stroke="#A85530" stroke-width=".9"></rect>
+    <text x="56" y="9.6" text-anchor="middle" font-size="6.5" font-weight="600" fill="#A85530">FDA and product rules</text>
+    <text x="56" y="18" text-anchor="middle" font-size="6.5" font-weight="600" fill="#A85530">attach here</text>
+    <line x1="56" y1="23" x2="56" y2="31" stroke="#A85530" stroke-width=".9"></line><path d="M53 29 L56 34 L59 29Z" fill="#A85530"></path>
+    <rect x="261" y="0.5" width="96" height="22" fill="#E3EDE8" stroke="#2E6B5C" stroke-width=".9"></rect>
+    <text x="309" y="9.6" text-anchor="middle" font-size="6.5" font-weight="600" fill="#2E6B5C">Program-level claims</text>
+    <text x="309" y="18" text-anchor="middle" font-size="6.5" font-weight="600" fill="#2E6B5C">only, none on products</text>
+    <line x1="309" y1="23" x2="309" y2="31" stroke="#2E6B5C" stroke-width=".9"></line><path d="M306 29 L309 34 L312 29Z" fill="#2E6B5C"></path>
+    <g font-size="8.6" font-weight="600" fill="#fff" text-anchor="middle">
+      <rect x="0" y="35" width="112" height="30" fill="#23272D"></rect><text x="56" y="53">Brand</text>
+      <rect x="126.5" y="35" width="112" height="30" fill="#454F5E"></rect><text x="182.5" y="53">Retailer</text>
+      <rect x="253" y="35" width="112" height="30" fill="#2E6B5C"></rect><text x="309" y="53">Orcasho</text>
+      <rect x="375.5" y="35" width="112" height="30" fill="#6A6E75"></rect><text x="431.5" y="53">Patient</text>
+    </g>
+    <g stroke="#6A6E75" stroke-width="1"><line x1="113" y1="50" x2="121" y2="50"></line><line x1="239.5" y1="50" x2="248" y2="50"></line><line x1="366" y1="50" x2="370.5" y2="50"></line></g>
+    <g fill="#6A6E75"><path d="M120 47 L125 50 L120 53Z"></path><path d="M247 47 L252 50 L247 53Z"></path><path d="M370 47 L375 50 L370 53Z"></path></g>
+    <g font-size="6.8" fill="#454F5E" text-anchor="middle">
+      <text x="56" y="77">Makes, labels and holds</text><text x="56" y="86">the supplement status</text>
+      <text x="182.5" y="77">Sells the sealed pack</text>
+      <text x="309" y="77">Designs the combination.</text><text x="309" y="86">Never opens or relabels</text>
+      <text x="431.5" y="77">Receives the plan</text><text x="431.5" y="86">and the product</text>
+    </g>
+  </svg>
+  <div class="caption">Where the patient buys from the retailer directly, Orcasho never handles a pack.</div>
+
+  <table>
+    <colgroup><col style="width:24%"><col style="width:36%"><col style="width:40%"></colgroup>
+    <tbody><tr><th>Area</th><th>What it covers</th><th class="t">Orcasho position</th></tr>
+    <tr><td>Product manufacture, licensing, labelling</td><td>Rules for whoever makes and labels a product</td><td>Orcasho never makes, opens, relabels or repackages. Brands carry that status.</td></tr>
+    <tr><td>Supplement status (US)</td><td>Supplements are sold under the Dietary Supplement Health and Education Act. No pre-market FDA approval is needed.</td><td>Every item is an existing retail product with the status its manufacturer already holds.</td></tr>
+    <tr><td>Product claims</td><td>Structure and function claims and disease claims on a product</td><td>Orcasho makes no product claims. Communication is at program level, and disease language stays off product links and pack inserts.</td></tr>
+    <tr><td>Patient-reported outcomes</td><td>FDA guidance on measuring what only the patient can report, such as reflux or bloating</td><td>Claim framework is not triggered. Orcasho follows the principle in how it measures, and does not call its metric an FDA-qualified endpoint.</td></tr>
+    <tr><td>Patient-focused development</td><td>Capturing patient experience systematically</td><td>The 20-day cycle runs this principle as day-to-day operations.</td></tr>
+    <tr><td>Clinical decision support software</td><td>January 2026 FDA guidance on when doctor-facing software sits outside the device definition</td><td>Doctor-facing, transparent basis. An OSS clinician decides and signs every prescription. No imaging or waveform processing.</td></tr>
+    <tr><td>Real-world AI performance</td><td>FDA request for comment on monitoring AI after deployment (discussion only, not final guidance)</td><td>Each prescription and feedback pair updates the model. Human review sits in the loop.</td></tr>
+  </tbody></table>
+
+  <h2 style="margin-top:14pt">Do the supplements need a prescription?</h2>
+  <p class="body">Retail supplements are generally sold without one. Orcasho's programmes still run with clinical oversight and a written record, delivered by appropriately authorized professionals where the patient's location requires it. A clinical treatment recommendation to a patient is kept separate from any manufacturer product claim. The GLP-1 itself stays a prescription medicine, and every dose decision on it stays with USC.</p>
+  <div class="src">Sources: FDA PRO and COA glossary, FDA patient-focused drug development program, FDA September 2025 request for comment on AI-enabled device performance, January 2026 FDA clinical decision support guidance.</div>
+  <div class="ftr">9</div>
+</section>
+<section class="page abs" aria-label="Page 10"><div class="t hd" style="left: 54pt; width: 487.5pt; top: 49.3pt;"><span class="hl">GLP-1 TREATMENT DIFFERENTIATOR</span><span>Orcasho Scientific Solutions</span></div><div class="bx rule" style="left:54pt;top:63pt;width:487.50pt;height:0.70pt;"></div><div class="bx rule" style="left:54pt;top:795pt;width:487.50pt;height:0.70pt;"></div><div class="t pn" style="left: 54pt; width: 487.5pt; top: 801.39pt;">10</div><div class="t lbl" style="left: 54pt; width: 487.5pt; top: 81.14pt;">References</div><h1 class="t ttl" style="left: 54pt; width: 487.5pt; top: 95.55pt;">Where the Host's working methods come from</h1><div class="bx rule" style="left:54pt;top:165.0pt;width:487.50pt;height:0.70pt;"></div><p class="t lead" style="left: 54pt; width: 487.5pt; top: 174.43pt;">Every method and figure in the "how they work today" column and the "why the gap matters" tiles is taken from these public sources, listed so the Host can check them directly.</p><div class="t rn" style="left: 54pt; width: 20pt; top: 224.54pt;">[1]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 224.93pt;">Integrating nutrition and physical activity with GLP-1 therapies for obesity and diabetes management: an international consensus. PMC.<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12661421/">https:/<wbr>/<wbr>pmc.ncbi.nlm.nih.gov/<wbr>articles/<wbr>PMC12661421/<wbr></a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 265.04pt;">[2]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 265.43pt;">American Association of Clinical Endocrinology. Nutritional considerations for patients on obesity medications (2025).<a href="https://pro.aace.com/pdfs/considerations-for-patients-on-obesity-medication.pdf">https:/<wbr>/<wbr>pro.aace.com/<wbr>pdfs/<wbr>considerations-<wbr>for-<wbr>patients-<wbr>on-<wbr>obesity-<wbr>medication.pdf</a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 293.54pt;">[3]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 293.93pt;">Avoiding Malnutrition in the Era of GLP-1 Medications: Emerging Evidence and Opportunities for Integrated Nutrition Care. PMC.<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13494215/">https:/<wbr>/<wbr>www.ncbi.nlm.nih.gov/<wbr>pmc/<wbr>articles/<wbr>PMC13494215/<wbr></a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 322.74pt;">[4]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 323.13pt;">Asian Indian consensus recommendations on nutrition with GLP-1 therapies, as reported in Business Standard, December 2026.<a href="https://www.business-standard.com/content/press-releases-ani/as-glp-1-therapies-reshape-diabetes-care-experts-say-nutrition-cannot-be-an-afterthought-126120300362_1.html">https:/<wbr>/<wbr>www.business-<wbr>standard.com/<wbr>content/<wbr>press-<wbr>releases-<wbr>ani/<wbr>as-<wbr>glp-<wbr>1-<wbr>therapies-<wbr>reshape-<wbr>diabetes-<wbr>care-<wbr>experts-<wbr>say-<wbr>nutrition-<wbr>cannot-<wbr>be-<wbr>an-<wbr>afterthought-<wbr>126120300362_1.html</a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 361.74pt;">[5]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 362.13pt;">Diet and exercise guidance for patients taking GLP-1s. JAMA Internal Medicine patient page, July 2025 (University of Wisconsin copy).<a href="https://www.fammed.wisc.edu/files/webfm-uploads/documents/patient-care/food-is-medicine/meal-plan-benefits-while-taking-glp-1s.pdf">https:/<wbr>/<wbr>www.fammed.wisc.edu/<wbr>files/<wbr>webfm-<wbr>uploads/<wbr>documents/<wbr>patient-<wbr>care/<wbr>food-<wbr>is-<wbr>medicine/<wbr>meal-<wbr>plan-<wbr>benefits-<wbr>while-<wbr>taking-<wbr>glp-<wbr>1s.pdf</a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 402.24pt;">[6]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 402.63pt;">GLP-1 Medications and Muscle Loss: What Physical Therapists Need to Know. Physitrack.<a href="https://www.physitrack.com/pl/insights/glp-1-muscle-loss-physical-therapy">https:/<wbr>/<wbr>www.physitrack.com/<wbr>pl/<wbr>insights/<wbr>glp-<wbr>1-<wbr>muscle-<wbr>loss-<wbr>physical-<wbr>therapy</a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 431.54pt;">[7]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 431.93pt;">Fat and lean mass changes during incretin-based therapy with structured exercise and nutritional support: a retrospective real-world pilot study (includes SURMOUNT-1 DXA figures). PMC.<a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13626787/">https:/<wbr>/<wbr>www.ncbi.nlm.nih.gov/<wbr>pmc/<wbr>articles/<wbr>PMC13626787/<wbr></a></div><div class="t rn" style="left: 54pt; width: 20pt; top: 471.24pt;">[8]</div><div class="t rt" style="left: 77.8pt; width: 463.7pt; top: 471.63pt;">Gastrointestinal tolerability of once-weekly semaglutide 2.4 mg in adults with overweight or obesity (STEP 1 to 3 pooled analysis). PMC.<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9293236">https:/<wbr>/<wbr>pmc.ncbi.nlm.nih.gov/<wbr>articles/<wbr>PMC9293236</a></div></section>
+<script>
+(function(){function fit(){var w=document.documentElement.clientWidth;var z=Math.min(1,(w-32)/794.56);document.documentElement.style.setProperty('--z',z>0?z:1);}
+fit();window.addEventListener('resize',fit);})();
+</script>
+</body></html>
